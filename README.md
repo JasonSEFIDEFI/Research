@@ -1,5 +1,12 @@
 # Computational Physics Research Portfolio
 
+## Featured photonics research
+
+- **[SEFI Photonics Workbench](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench)** — interactive, locally runnable Python simulator for single-photon dual-rail encoding and recovery. Explore timing drift, phase, loss and mixing, and compare the saddle decoder with the matched flat and bypass controls.
+- **[Coherent Saddle Encoding and Displacement Recovery: Residual-State Criteria and Timing Limits](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/Conjugate_Phase_Geometry_AIP_Advances.pdf)** — latest manuscript package, posted November 26, 2026. It gives a residual-state recovery criterion, a conditional two-oscillator model, and timing limits. The optical mapping is a proposal. The public copy is prepared for possible editorial replacement and does not establish acceptance. [Source and numerical checks](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/README.txt).
+
+The exact common-displacement result is consistent with established subsystem protection. The matched controls do not establish a curvature advantage or a hardware demonstration.
+
 ## Current education and long-term direction
 
 I am currently enrolled at **American InterContinental University (AIU)** in the **Bachelor of Science in Information Technology (BSIT)** program.

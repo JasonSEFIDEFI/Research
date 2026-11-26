@@ -77,7 +77,7 @@ The reading sequence retains the historical conceptual organization. Numbered di
 
 ## Institutional branch
 
-The separate [University of Westminster branch](https://github.com/JasonSEFIDEFI/PhD/tree/University-of-Westminster) retains its institutional submission materials and branch-specific README. This general portfolio does not imply submission acceptance or institutional endorsement.
+The separate [University of Westminster branch](https://github.com/JasonSEFIDEFI/Research/tree/University-of-Westminster) retains its institutional submission materials and branch-specific README. This general portfolio does not imply submission acceptance or institutional endorsement.
 
 ## Interactive Double Slit Explorer
 

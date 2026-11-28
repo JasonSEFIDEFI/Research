@@ -1,5 +1,10 @@
 # Computational Physics Research Portfolio
 
+**SEFI Research — Scientific Engineering and Field Integration**
+
+Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+
+
 ## Featured photonics research
 
 - **[SEFI Photonics Workbench](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench)** — interactive, locally runnable Python simulator for single-photon dual-rail encoding and recovery. Explore timing drift, phase, loss and mixing, and compare the saddle decoder with the matched flat and bypass controls.

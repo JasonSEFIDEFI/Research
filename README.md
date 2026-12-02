@@ -1,13 +1,21 @@
 # Computational Physics Research Portfolio
 
-## Current mathematical frontier
+## Current mathematical frontier — December 2, 2026
 
-The research has progressed from early geometric hypotheses and classical field simulations to exact constrained Hamiltonian analysis, Gram realizability, compatibility propagation and higher-order obstruction certificates. The current goal is to establish persistent admissible trajectory existence or nonexistence in the audited model, including exceptional and boundary cases.
+The active priority is exact constrained Hamiltonian dynamics, Gram realizability, compatibility propagation, and admissible persistent trajectories in the audited worldline model. [SEFI-PY's current roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY#current-mathematical-frontier--december-2-2026) supplies the detailed equations and status.
 
-[Current mathematical research and roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY/pull/14) · [Published foundational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md)
+| Result or task | Recorded status |
+| --- | --- |
+| Conditional canonical reconstruction and Lorentz covariance | [December 1 public computational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md); formal proof review remains |
+| Higher-order compatibility obstruction | Exact local development certificate reported in the December 2 roadmap |
+| Reflection-fixed elimination | 25 tested rational slices excluded; 20 positive-N candidates require negative gamma |
+| Recovered branch gamma = −K | Inadmissible for K > 0; branch containment does not establish completeness |
+| Boundary and exceptional cases | FR work reported in progress; separate gamma = 0 from gamma > 0 with d = 0 |
+| Persistent existence and full classification | Open; stabilization upper bound remains open |
 
-The current model assumes a geometric background. Physical emergence and experimental validation have not been established.
+The roadmap distinguishes the public milestone from local development through R29FQ, which awaits consolidated publication and isolated reproduction. The model assumes a Minkowski background. No emergence of spacetime, observed-particle identification, or experimental validation is established.
 
+[Detailed research status](RESEARCH_STATUS.md) · [Current research directions](Research-Directions.md)
 
 **SEFI Research — Scientific Engineering and Field Integration**
 
@@ -20,6 +28,16 @@ Broad scientific and engineering research spanning computational physics, photon
 - **[Coherent Saddle Encoding and Displacement Recovery: Residual-State Criteria and Timing Limits](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/Conjugate_Phase_Geometry_AIP_Advances.pdf)** — latest manuscript package, posted November 26, 2026. It gives a residual-state recovery criterion, a conditional two-oscillator model, and timing limits. The optical mapping is a proposal. The public copy is prepared for possible editorial replacement and does not establish acceptance. [Source and numerical checks](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/README.txt).
 
 The exact common-displacement result is consistent with established subsystem protection. The matched controls do not establish a curvature advantage or a hardware demonstration.
+
+## Research software and media
+
+- [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY): current mathematical roadmap, numerical tools, and reproducibility records.
+- [Standard quantum benchmark package](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/feat/quantum-benchmark-v1/benchmark_pipeline): packaged Python CLI, reference channels and decoders, 37 recorded benchmark tests, and [successful three-version CI](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/actions/runs/40046229740). This package is on a feature branch; it is not part of Stack main.
+- [Photonics workbench source](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench) and [browser demonstration](https://sefi-photonics-workbench.jasondurandutton.chatgpt.site/): specified encoding/recovery simulations with matched controls.
+- [Photonics video abstract](https://youtu.be/ICITJzIhq30), [Single Entity Field Interpretation abstract](https://youtu.be/OifuoTEW7PI), and [unified geometric research abstract](https://youtu.be/j3l01r9OOj8).
+- [Graphical abstract archive](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/tree/main/media/video-abstracts) and [GitHub landing page](https://github.com/JasonSEFIDEFI).
+
+Videos explain models and proposals. Passing software tests and successful CI do not establish hardware quantum error correction or a curvature-dependent advantage.
 
 ## Current education and long-term direction
 
@@ -43,7 +61,7 @@ ORCID: [0009-0004-8655-9901](https://orcid.org/0009-0004-8655-9901) · [GitHub p
 
 This portfolio supports academic review of an evolving theoretical and computational research programme and preparation toward my long-term goal of doctoral study in computational physics. Earlier materials explored a PhD by Published Work route and remain in the archive; they do not describe my current degree enrollment. Any future postgraduate route will depend on prerequisites, academic guidance, and admission requirements.
 
-The bounded question is whether explicit nonlinear field models support localized persistent excitations and whether perturbations admit compatible effective propagation geometries. Primordial unity motivates this question but is not an established premise.
+The current bounded question is whether the audited constrained Hamiltonian model admits persistent compatible trajectories with realizable geometry. Earlier nonlinear field-model studies of localized excitations remain separate research tracks. Primordial unity motivates investigation but is not an established premise.
 
 - **SEFI — Single Entity Field Interpretation:** proposed identity-space geometry and invariant structure.
 - **DEFI — Dynamic Entity Field Integration:** proposed variational coupling of worldline and identity-space degrees of freedom.
@@ -51,15 +69,15 @@ The bounded question is whether explicit nonlinear field models support localize
 
 These are research constructions, not independently established physical laws.
 
-## Current evidence and limits
+## Earlier field-model evidence and limits
 
 The [23 September 2026 mathematical checkpoint](10_DISSERTATION/research_direction_2026_09_23/research_direction_2026_09_23.md) records finite-domain traveling vortex-ring solutions, continuous global Noether charge, limited evolution and perturbation checks, preliminary non-axisymmetric probes, and a low-energy phase-sector effective metric. It also retains a Derrick-type obstruction under specified rest-state assumptions and unsuccessful alternative rest-loop searches.
 
 These results do not establish observed matter, spin or quantum statistics, electromagnetic charge, universal coupling, Einstein gravity, continuum existence, or general stability. Software verification is computational evidence, not experimental validation.
 
-## Updated displacement-engineered warp study
+## Earlier displacement-engineered warp study
 
-The current manuscript is **Displacement-Engineered Warp Fields: Stability Surfaces and Worldline Geometry**, dated **29 September 2026**. The supplied revision proposes
+The September 29, 2026 manuscript is **Displacement-Engineered Warp Fields: Stability Surfaces and Worldline Geometry**. The supplied revision proposes
 
 $$
 D:\mathbb R^4\times\mathbb R^n\to\mathbb R^4,\qquad
@@ -115,19 +133,19 @@ Reviewers can use their own GitHub Copilot access with the SEFI-PY repository as
 
 
 
-## Research checkpoint for discussion with Dr. Ersoy
+## Archived research checkpoint for discussion with Dr. Ersoy
 
-New materials dated 23 September 2026:
+Materials dated September 23, 2026:
 
 - [Dr. Ersoy discussion brief — PDF](10_DISSERTATION/research_direction_2026_09_23/dr_ersoy_discussion_2026_09_23.pdf) | [editable text](10_DISSERTATION/research_direction_2026_09_23/dr_ersoy_discussion_2026_09_23.md)
 - [Mathematical research direction — PDF](10_DISSERTATION/research_direction_2026_09_23/research_direction_2026_09_23.pdf) | [equations and editable text](10_DISSERTATION/research_direction_2026_09_23/research_direction_2026_09_23.md)
 - [Isolated computational research and evidence](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/SEFI-PY%20Evolution/research/physical_matter_2026_09_23)
 
-The explicit goal is to derive physical matter and test whether field excitations can generate a universally experienced geometry. That goal remains open. Current results comprise moving classical loops carrying model Noether charge, limited perturbation checks, a time-harmonic rest-state obstruction for the baseline parameters, and unsuccessful initial searches after a proposed parameter change. These documents are for research discussion and independent review; they are not a completed physical theory or a journal submission.
+The explicit goal is to derive physical matter and test whether field excitations can generate a universally experienced geometry. That goal remains open. The September checkpoint reports moving classical loops carrying model Noether charge, limited perturbation checks, a time-harmonic rest-state obstruction for the baseline parameters, and unsuccessful initial searches after a proposed parameter change. These documents are for research discussion and independent review; they are not a completed physical theory or a journal submission.
 
 ## Jason Duran Dutton
 
-This repository serves as the primary research archive supporting a proposed PhD by Published Work submission.
+This repository preserves independent mathematical research and its manuscript lineage alongside current BSIT studies and the long-term goal of graduate study in physics. Earlier PhD by Published Work materials remain historical records.
 
 The portfolio documents the development of an interdisciplinary research program spanning:
 
@@ -177,11 +195,11 @@ The research program investigates how stability, persistence, identity, curvatur
 
 The body of work evolved sequentially through a series of manuscripts, software implementations, and engineering applications.
 
-Reviewers are encouraged to follow the reading order below.
+Start with the current mathematical frontier above. The historical reading order below records the development of the wider program; it does not rank current research priorities.
 
 ---
 
-# Recommended Evaluation Sequence
+# Historical Manuscript Reading Sequence
 
 ---
 
@@ -291,7 +309,7 @@ Journal of Mathematical Physics
 JMP26-AR-02666
 ```
 
-This manuscript serves as the primary synthesis work of the research program.
+This earlier manuscript records a synthesis of the research program at that stage.
 
 It integrates:
 
@@ -508,7 +526,7 @@ Contents include:
 - Framework summaries
 - Terminology references
 
-### Current Draft
+### Archived Synthesis Draft
 
 **SEFI: The Big Picture**
 
@@ -574,7 +592,7 @@ The combination of practical engineering experience and independent theoretical 
 
 ---
 
-# Current Publication Pipeline
+# Manuscript and Submission Records
 
 Recorded journal submission identifiers are retained above. Current review or publication status is not established by those identifiers. Additional work concerns software development, validation studies, and dissertation synthesis.
 
@@ -593,7 +611,7 @@ https://github.com/JasonSEFIDEFI
 
 This repository serves as the master archive for independent research supporting my long-term computational-physics goal. Historical PhD by Published Work materials are retained for provenance.
 
-## Research synchronization - October 18, 2026
+## Archived research synchronization - October 18, 2026
 
 - [Manuscript archive and author-review drafts](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/RESEARCH-UPDATE-2026-10-18.md).
 - [New simulations, assumptions, and reproducible calculations](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/research/2026-10-18).

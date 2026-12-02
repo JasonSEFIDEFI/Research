@@ -1,10 +1,14 @@
 # Research Directions
 
-## Central doctoral problem
+## Current mathematical priority — December 2, 2026
 
-The SEFI–DEFI–GWFM programme asks whether explicit nonlinear field models support localized persistent excitations and whether their perturbations admit compatible effective propagation geometries. Primordial unity supplies motivation, not a premise. SEFI identity-space, DEFI variational coupling, and GWFM worldline constructions remain subject to analysis and comparison with established physics.
+The current question is whether the audited constrained worldline Hamiltonian admits persistent compatible trajectories with realizable geometry. Follow [SEFI-PY's mathematical roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY) and the [December 1 public milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md).
 
-## Primary direction: localized excitations and effective geometry
+Priorities are to complete boundary and exceptional-case classification, distinguish branch containment from exhaustion, and establish a rigorous persistent-existence or nonexistence result. The December 2 roadmap reports local developments through R29FQ and FR work in progress; the later development record awaits consolidated publication and isolated reproduction. Formal proof review and the stabilization upper bound remain open.
+
+The model assumes a Minkowski background. Physical emergence and particle identification are separate unresolved questions. Earlier localized-field, correlation, and applied software studies below retain their own assumptions and evidence.
+
+## Separate field-model track: localized excitations and effective geometry
 
 The [23 September 2026 checkpoint](10_DISSERTATION/research_direction_2026_09_23/research_direction_2026_09_23.md) records finite-domain traveling vortex rings, continuous global Noether charge, limited perturbation tests, two preliminary non-axisymmetric probes, and a low-energy phase-sector effective metric. It also records a Derrick-type obstruction under specified rest-state assumptions and unsuccessful alternative rest-loop searches.
 
@@ -12,7 +16,7 @@ Priority work is continuum and domain convergence, existence and nonexistence an
 
 ## Displacement-engineered warp geometry
 
-The current manuscript is *Displacement-Engineered Warp Fields: Stability Surfaces and Worldline Geometry* (29 September 2026). Its proposed objects are
+The September 29, 2026 manuscript is *Displacement-Engineered Warp Fields: Stability Surfaces and Worldline Geometry*. Its proposed objects are
 
 $$
 D:\mathbb R^4\times\mathbb R^n\to\mathbb R^4,\qquad
@@ -32,7 +36,9 @@ Next work must specify an action or governing equations, explicit and dimensiona
 
 ## Photonic quantum error correction
 
-Investigate explicit stabilizer-to-geometry mappings, decoder construction, logical-error benchmarking, scaling, hardware-aware noise, and ablations against established bosonic or photonic methods. Resemblance between algebraic stabilizers and geometric surfaces is a hypothesis requiring quantitative validation.
+Current applied work includes the [coherent saddle encoding manuscript and numerical checks](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts), the [photonic encoding/recovery workbench](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench), and the separate [standard quantum benchmark package](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/feat/quantum-benchmark-v1/benchmark_pipeline). Exact common-displacement recovery is consistent with established subsystem protection; matched flat controls do not establish a curvature advantage.
+
+Next work must use specified noise and decoding channels, unconditional state/entanglement metrics, matched controls, convergence checks, and hardware-aware calibration where physical claims are intended. Neither the earlier identity-bit prototype nor the foundational Hamiltonian results establish hardware QEC performance.
 
 ## Systems modeling
 

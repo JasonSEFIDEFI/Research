@@ -1,8 +1,33 @@
 # Research status
 
-Updated 24 October 2026. This repository was renamed from PhD to Research at the author's request. Repository history and existing manuscript status are retained.
+Updated December 2, 2026. This repository was renamed from PhD to Research at the author's request. Repository history and existing manuscript status are retained.
 
-## Computing-resource hypothesis — 4 November 2026
+## Current mathematical frontier — December 2, 2026
+
+The active priority is exact constrained Hamiltonian dynamics, Gram realizability, compatibility propagation, and admissible persistent trajectories in the audited worldline model. [SEFI-PY's current roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY#current-mathematical-frontier--december-2-2026) supplies the detailed equations and status.
+
+| Result or task | Recorded status |
+| --- | --- |
+| Conditional canonical reconstruction and Lorentz covariance | [December 1 public computational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md); formal proof review remains |
+| Higher-order compatibility obstruction | Exact local development certificate reported in the December 2 roadmap |
+| Reflection-fixed elimination | 25 tested rational slices excluded; 20 positive-N candidates require negative gamma |
+| Recovered branch gamma = −K | Inadmissible for K > 0; branch containment does not establish completeness |
+| Boundary and exceptional cases | FR work reported in progress; separate gamma = 0 from gamma > 0 with d = 0 |
+| Persistent existence and full classification | Open; stabilization upper bound remains open |
+
+The roadmap distinguishes the public milestone from local development through R29FQ, which awaits consolidated publication and isolated reproduction. The model assumes a Minkowski background. No emergence of spacetime, observed-particle identification, or experimental validation is established.
+
+## Separate exploratory research branches
+
+- [Research PR #4](https://github.com/JasonSEFIDEFI/Research/pull/4) preserves the charged two-field scalar audit and its corrected same-grid radial calculations. It remains a draft, **Exploratory / Not Promoted**. The internal technical self-audit is distinct from independent scientific review; continuum/nonlinear 3D stability and the physical spin/current bridge remain open.
+- [Research PR #2](https://github.com/JasonSEFIDEFI/Research/pull/2) preserves the Lieb–Liniger correlation-transport work for author review. Static spectral endpoints and a specified finite-time protocol are distinct tasks.
+- [Standard quantum benchmark](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/feat/quantum-benchmark-v1/benchmark_pipeline) and [photonics workbench](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench) are separate applied software tracks, with their own models, tests, and branch-specific instructions.
+
+These links make existing work discoverable; they do not merge, promote, or replace its scientific conclusions.
+
+## Earlier field-model and application checkpoints
+
+### Computing-resource hypothesis — 4 November 2026
 
 [Initial brief, protocol, code and results](research/2026-11-04/coupled-computing-pilot/README.md)
 test a forced, damped extension of the fixed-geometry DEFI linear oscillator reduction
@@ -31,19 +56,19 @@ The package contains all initial and recovery attempts, raw profiles, grid/domai
 
 [Draft SEFI-PY pull request #6](https://github.com/JasonSEFIDEFI/SEFI-PY/pull/6) contains the new research package; it is published on a research branch and has not been merged into SEFI-PY main. **Exploratory / Not Promoted.** There is no observed-particle, global minimization, general nonlinear stability or established novelty claim, and no journal submission. Next work is frequency/fold continuation, coupling dependence and a detailed comparison with existing multi-field soliton literature. This update follows the existing localized-field priority and preserves the [SEFI-INV-001 approval gate](research/checkpoints/SEFI-INV-001.md).
 
-## Current research priority
+## Earlier research priority — October 2026
 
 [Research review and priorities](research/2026-10-24/research-priorities/REVIEW.md): concentrate on the existing two-field localized-vacuum branch, derive an effective collective-coordinate/identity correspondence, and then study interactions. Preserve the moving-ring branch and use Lieb–Liniger as a bounded exact correlation benchmark. Application tracks remain separate until they supply their missing constitutive or experimental inputs.
 
 The review follows the author's instruction to follow the mathematics from his models. It ranks the major documented research tracks, identifies the next decisive calculations, and records the limits of its source review.
 
-## Latest technical checkpoint
+## Earlier Hamiltonian checkpoint — October 2026
 
 [SEFI Hamiltonian audit](research/2026-10-24/sefi-hamiltonian-audit/REPORT.md): explicit coordinate-time reduction of the newer foundations action, handling its reparametrization constraints. The unrestricted nonzero-curvature-coupled realization admits regular timelike histories with energy unbounded below. This is a mathematical obstruction to a globally positive-energy reading of that realization, not a disproof of every possible single-entity interpretation.
 
 The folder includes the complete derivation, pinned source manifest, reproducible Python/SymPy checks and numerical results. Exact symbolic claims, numerical implementation evidence, and unconstructed physical hypotheses are separated.
 
-## Prior checkpoint
+## Earlier correlation checkpoint
 
 [Exact two-body finite-jump correlation transport and finite-N endpoint benchmarks](https://github.com/JasonSEFIDEFI/Research/tree/6e77ff32c13e3a7bf8b7a22b317dd3f708713851/10_DISSERTATION/cyclic_transport_2026_10_24) remains published on the `research/lieb-liniger-response-2026-10-21` branch. It includes bound-state leakage and cutoff errors, and static repulsive Bethe results through N=24. Lieb–Liniger assumes geometry, particles and interaction; it does not derive SEFI ontology.
 

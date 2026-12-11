@@ -29,6 +29,12 @@ Broad scientific and engineering research spanning computational physics, photon
 
 The exact common-displacement result is consistent with established subsystem protection. The matched controls do not establish a curvature advantage or a hardware demonstration.
 
+## SEFI — Illustrated Edition
+
+[Read or download the illustrated book (PDF)](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/SEFI%20-%20Illustrated%20Edition.pdf) — posted December 11, 2026. [Edition details and 21 illustrations](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/tree/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI) · [Earlier textbook editions](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/README.md).
+
+An illustrated author manuscript presenting the original Single Entity Field Interpretation and conceptual field models. Current mathematical results and their assumptions remain documented separately in SEFI-PY.
+
 ## Research software and media
 
 - [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY): current mathematical roadmap, numerical tools, and reproducibility records.

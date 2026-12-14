@@ -24,13 +24,6 @@ The roadmap distinguishes the public milestone from local development through R2
 Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
 
 
-## Featured photonics research
-
-- **[SEFI Photonics Workbench](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench)** — interactive, locally runnable Python simulator for single-photon dual-rail encoding and recovery. Explore timing drift, phase, loss and mixing, and compare the saddle decoder with the matched flat and bypass controls.
-- **[Coherent Saddle Encoding and Displacement Recovery: Residual-State Criteria and Timing Limits](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/Conjugate_Phase_Geometry_AIP_Advances.pdf)** — latest manuscript package, posted November 26, 2026. It gives a residual-state recovery criterion, a conditional two-oscillator model, and timing limits. The optical mapping is a proposal. The public copy is prepared for possible editorial replacement and does not establish acceptance. [Source and numerical checks](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/README.txt).
-
-The exact common-displacement result is consistent with established subsystem protection. The matched controls do not establish a curvature advantage or a hardware demonstration.
-
 ## SEFI — Illustrated Edition
 
 [Read or download the illustrated book (PDF)](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/SEFI%20-%20Illustrated%20Edition.pdf) — posted December 11, 2026. [Edition details and 21 illustrations](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/tree/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI) · [Earlier textbook editions](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/README.md).
@@ -41,8 +34,6 @@ An illustrated author manuscript presenting the original Single Entity Field Int
 
 - [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY): current mathematical roadmap, numerical tools, and reproducibility records.
 - [Standard quantum benchmark package](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/feat/quantum-benchmark-v1/benchmark_pipeline): packaged Python CLI, reference channels and decoders, 37 recorded benchmark tests, and [successful three-version CI](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/actions/runs/40046229740). This package is on a feature branch; it is not part of Stack main.
-- [Photonics workbench source](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench) and [browser demonstration](https://sefi-photonics-workbench.jasondurandutton.chatgpt.site/): specified encoding/recovery simulations with matched controls.
-- [Photonics video abstract](https://youtu.be/ICITJzIhq30), [Single Entity Field Interpretation abstract](https://youtu.be/OifuoTEW7PI), and [unified geometric research abstract](https://youtu.be/j3l01r9OOj8).
 - [Graphical abstract archive](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/tree/main/media/video-abstracts) and [GitHub landing page](https://github.com/JasonSEFIDEFI).
 
 Videos explain models and proposals. Passing software tests and successful CI do not establish hardware quantum error correction or a curvature-dependent advantage.
@@ -416,7 +407,6 @@ Recorded submission identifier (provenance only):
 
 ```text
 AIP Advances
-ADV26-AR-04574
 ```
 
 Application of the framework to quantum-information systems and geometric quantum error correction.

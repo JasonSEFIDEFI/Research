@@ -1,3 +1,5 @@
+> **Current research — December 2026:** [Geometry-dependent quantum recovery: start here](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md). Includes exact results, frozen computational evidence and Windows/Linux/macOS reproduction instructions. Working research, not peer-reviewed or institutionally endorsed.
+
 # Computational Physics Research Portfolio
 
 ## Current mathematical frontier — December 2, 2026

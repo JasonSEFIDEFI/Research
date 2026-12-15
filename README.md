@@ -1,3 +1,28 @@
+# SEFI Research — Scientific Engineering and Field Integration
+
+**Jason Duran Dutton | Independent mathematical, computational and engineering research**
+
+Can simple mathematical rules explain how geometry, distinguishable structures and interactions arise? Can understanding those rules help us build better technology?
+
+This is the central motivation of the programme. We investigate when structures are mathematically realizable, when they persist under dynamics, and how geometry affects information and its recovery. The work proceeds from explicit assumptions to derivation, computation and, where applicable, experimental validation.
+
+## Start here
+
+| Read | Purpose |
+|---|---|
+| [Research programme](RESEARCH_PROGRAMME.md) | Plain-language purpose, track map and research sequence |
+| [Evidence register](EVIDENCE_REGISTER.md) | Selected mathematical and computational results with limits |
+| [Publication register](PUBLICATION_REGISTER.md) | Distinguishes working manuscripts and public deposits from verified peer-reviewed publications |
+| [Research methodology](RESEARCH_METHODOLOGY.md) | Standards for assumptions, verification and validation |
+| [Quantum recovery](QUANTUM-RECOVERY.md) | Current model-specific quantum information research and reproducibility |
+| [Research status](RESEARCH_STATUS.md) | Detailed dated progress and open questions |
+
+The foundational, localized-field and quantum-information tracks share a mathematical motivation, but no universal physical bridge is claimed. The current worldline model assumes a geometric background. The quantum recovery results do not require the original SEFI hypothesis.
+
+---
+
+## Detailed portfolio and historical records
+
 > **New perspective article — December 2026:** [Geometry as a Design Principle for Scalable Quantum Error Correction](Geometric-QEC/README.md). Research overview, reproducibility resources and publication status.
 
 > **Current research — December 2026:** [Geometry-dependent quantum recovery: start here](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md). Includes exact results, frozen computational evidence and Windows/Linux/macOS reproduction instructions. Working research, not peer-reviewed or institutionally endorsed.

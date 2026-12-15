@@ -20,8 +20,8 @@ The supporting oscillator-mediated mathematical model establishes a sufficient s
 
 ## Publication materials
 
-The illustrated PDF and editable manuscript are being prepared for faculty review. Binary files are not yet deposited here. Illustrations are conceptual unless explicitly identified as mathematical plots; proposed resource savings are not measured performance.
+The author has completed a 15-page illustrated faculty-review draft dated December 2026. The PDF deposit is pending binary transfer. SHA-256 of the supplied PDF: `d77ea9cec3309e88abb7ceefaa98dfca87d22c0150d04da6047a22d7b1a90270`. Illustrations are conceptual unless explicitly identified as mathematical plots; proposed resource savings are not measured performance.
 
 ## Rights and attribution
 
-Copyright © 2026 Jason Duran Dutton. The [repository research license](../LICENSE) applies unless a specific file carries a different notice. Linked software retains its own license. AI-assisted conceptual illustrations must be identified as such; no third-party reference images are licensed by this notice. See [RIGHTS.md](RIGHTS.md).
+Copyright © 2026 Jason Duran Dutton. The [repository research license](../LICENSE) applies unless a specific file carries a different notice. Linked software retains its own license. The manuscript discloses AI-assisted drafting, editing and conceptual illustrations (highlight and Figures 1, 2, 6–9); Figures 3–5 are model-based diagrams; no third-party reference images are licensed by this notice. See [RIGHTS.md](RIGHTS.md).

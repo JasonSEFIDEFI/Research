@@ -1,3 +1,5 @@
+> **New perspective article — December 2026:** [Geometry as a Design Principle for Scalable Quantum Error Correction](Geometric-QEC/README.md). Research overview, reproducibility resources and publication status.
+
 > **Current research — December 2026:** [Geometry-dependent quantum recovery: start here](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md). Includes exact results, frozen computational evidence and Windows/Linux/macOS reproduction instructions. Working research, not peer-reviewed or institutionally endorsed.
 
 # Computational Physics Research Portfolio

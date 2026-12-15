@@ -1,0 +1,41 @@
+# SEFI — Scientific Engineering and Field Integration
+
+Jason Duran Dutton | Independent research | 15 December 2026
+
+## The question
+
+Can simple mathematical rules explain how geometry, distinguishable structures and interactions arise, and can understanding those rules help us design better technology?
+
+Think of a stable pattern in a moving fluid. The pattern can be identifiable even while the material moves. This is an analogy, not a proposed identification of particles with fluid vortices. The research asks what conditions permit such structure, what prevents it, and how geometry affects the preservation or recovery of information.
+
+## Programme map
+
+| Track | Question | Evidence and limits |
+|---|---|---|
+| Foundations (GWFM, original SEFI, DEFI) | Can a specified dynamical model support realizable geometry and persistent compatible states? | [Foundational audit](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/research/emergent-consciousness-math/research/foundational_audit/CP098); current model assumes Minkowski geometry. Emergence of spacetime and particle identification remain open. |
+| Localized field structures | When do field equations admit localized excitations, and what limits their stability? | [Field-model directions](Research-Directions.md); finite-domain calculations and conditional obstructions, not general stability or observed matter. |
+| Quantum information and photonics | How do encoding geometry, noise and recovery interact? | [Quantum recovery](QUANTUM-RECOVERY.md), [QEC perspective](Geometric-QEC/README.md), [benchmark software](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack). Model-specific results; no hardware advantage established. |
+| Scientific computing | How can mathematical claims be checked and reproduced? | [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY); symbolic checks, numerical experiments, negative results and software tests. |
+| Exploratory engineering | Can geometric methods inform practical design? | [Voxel prototypes](https://github.com/JasonSEFIDEFI/SEFI-Voxel), [warp geometry](Warp-Field-Geometry.md); proposals and software, not working physical devices. |
+
+The common theme is geometry, dynamics, constraints and information. The tracks share questions and methods, not a demonstrated universal physical law. Quantum recovery results do not require the original field hypothesis. A mathematical bridge between tracks must be derived rather than assumed.
+
+## Research origins and terminology
+
+SEFI now denotes Scientific Engineering and Field Integration, the umbrella programme. The original Single Entity Field Interpretation is a specific hypothesis within it. GWFM concerns geometric worldline foundations; DEFI (Dynamic Entity Field Integration) concerns proposed dynamical coupling. Historical terminology and source material are preserved in [SEFI](https://github.com/JasonSEFIDEFI/SEFI) and [manuscripts](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts).
+
+## Research sequence
+
+1. Specify the mathematical model and assumptions.
+2. Derive exact identities, compatibility conditions and obstructions.
+3. Check derivations and investigate numerical behaviour against suitable controls.
+4. Establish the scope of each result and identify unresolved cases.
+5. Test proposed applications using their own physical models and independent validation.
+
+Current priorities: admissible-state classification and persistent existence in the worldline model; independent review of geometry-dependent quantum recovery; controlled field-model investigations. See [research status](RESEARCH_STATUS.md) and [directions](Research-Directions.md).
+
+## Academic review
+
+[Evidence register](EVIDENCE_REGISTER.md) · [Publication status](PUBLICATION_REGISTER.md) · [Methodology](RESEARCH_METHODOLOGY.md).
+
+This is an independent research programme, not an awarded doctorate, institutional research affiliation or completed unified theory.

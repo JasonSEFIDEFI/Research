@@ -6,6 +6,10 @@ How do geometry, dynamics and constraints determine which structures can exist, 
 
 This is the central question of my independent research programme. I work from explicit mathematical models to exact derivation, computational testing and, where possible, independent experimental validation. The programme has related but scientifically distinct tracks: a result in one is not assumed to prove another.
 
+<p align="center"><img src="assets/geometry-aware-qec/qec-highlight.webp" alt="Geometry as a design principle for scalable quantum error correction" width="830"></p>
+
+*Conceptual artwork from my December 2026 perspective draft (AI-assisted); not a physical apparatus or scaling demonstration.*
+
 ## Start here
 
 | I want to… | Go to |
@@ -18,13 +22,16 @@ This is the central question of my independent research programme. I work from e
 
 ## Current research
 
-<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/SEFI-PY/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/figures/manuscript/FIG01_geometric_architecture.png" alt="Diagram of the geometric quantum recovery model" width="780"></p>
-
-*Research model: conditional dynamics, encoding, noise and recovery. Source: [frozen figure package](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/figures/manuscript).*
 
 ### Quantum information and photonics
 
-When does geometry permit optimal unitary recovery, and when is a more general recovery operation necessary?
+When does geometry permit optimal unitary recovery, and when is a more general recovery operation necessary? **Why does this matter?** A scalable quantum computer must not only create and manipulate qubits, but also preserve encoded information within a realistic resource budget. Encoding and recovery should be considered together.
+
+<p align="center"><img src="assets/geometry-aware-qec/qec-geometry.webp" alt="Three complementary levels of geometry: hardware, encoding and dynamics" width="790"></p>
+
+*Conceptual illustration from the December 2026 perspective; the three levels are design considerations, not proof of a new code.*
+
+The [technical study](QUANTUM-RECOVERY.md) uses a four-level register coupled to two harmonic oscillators; the [perspective article](Geometric-QEC/README.md) asks how such bounded results can guide hardware-aware design. Both full manuscripts remain private working drafts for academic review.
 
 The recorded four-dimensional example gives optimal entanglement fidelity **9/32**, with every logical unitary strictly below **1799/6400**. The certified difference exceeds 1/6400. It is a mathematical result for a specific channel; absolute fidelity is low, and neither fault tolerance nor hardware resource savings has been demonstrated.
 
@@ -62,4 +69,4 @@ I am pursuing a BSIT at American InterContinental University, with the long-term
 
 [Professional portfolio](https://github.com/JasonSEFIDEFI/CV-) · [Résumé](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf) · [Contact](mailto:sefidefi@outlook.com) · [GitHub profile](https://github.com/JasonSEFIDEFI)
 
-_Last navigation review: December 16, 2026. All scientific artifacts and earlier revisions remain available through their repositories and Git history._
+_Last navigation review: December 16, 2026. [Rights and figure credits](RIGHTS_AND_LICENSING.md). All scientific artifacts and earlier revisions remain available through their repositories and Git history._

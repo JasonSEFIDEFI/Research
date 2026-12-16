@@ -2,26 +2,65 @@
 
 *Anticipating the Next Computational Bottleneck*
 
-Jason Duran Dutton — December 2026
+Jason Duran Dutton · BSIT student, American InterContinental University  
+December 2026 · Independent perspective draft for faculty consultation
 
-Perspective article in development for faculty consultation. Not peer-reviewed, accepted for publication, or institutionally endorsed.
+<p align="center"><img src="../assets/geometry-aware-qec/qec-highlight.webp" alt="Geometry as a design principle for scalable quantum error correction" width="830"></p>
 
-## Research overview
 
-Scaling quantum computers requires more than increasing physical qubit counts. Encoding, hardware connectivity, control and recovery should be considered together to investigate whether avoidable correction demands can be reduced.
+*Conceptual artwork from the article; not an experimental apparatus or demonstrated engineering advantage.*
 
-The supporting oscillator-mediated mathematical model establishes a sufficient symmetry condition for optimal unitary recovery and an explicit asymmetric example in which general logical recovery attains entanglement fidelity 9/32, while every logical unitary attains strictly less than 1799/6400. The certified difference exceeds 1/6400. These are model-specific results, not evidence of hardware resource savings or fault-tolerant scalability.
+## Building a quantum computer is not enough
 
-## Reproduce the mathematics
+More qubits do not automatically mean more useful computation. Error detection, decoding, measurement, communication and control consume resources. The question is how much reliable computation can be obtained from the resources available.
 
-- [Research overview and reproduction instructions](../QUANTUM-RECOVERY.md)
-- [Version-pinned verification scripts](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/portable)
-- [Interactive photonics workbench](https://sefi-photonics-workbench.jasondurandutton.chatgpt.site/) — related educational exploration; not a verification of the newer theorem. Current service availability has not been checked.
+<p align="center"><img src="../assets/geometry-aware-qec/qec-bottleneck.webp" alt="Illustrative fault-tolerant quantum computing resource bottleneck" width="790"></p>
 
-## Publication materials
 
-The author has completed a 15-page illustrated faculty-review draft dated December 2026. The PDF deposit is pending binary transfer. SHA-256 of the supplied PDF: `d77ea9cec3309e88abb7ceefaa98dfca87d22c0150d04da6047a22d7b1a90270`. Illustrations are conceptual unless explicitly identified as mathematical plots; proposed resource savings are not measured performance.
+*Conceptual, architecture-dependent illustration: no universal hardware overhead or measured resource relationship is claimed.*
 
-## Rights and attribution
+## Why geometry matters
 
-Copyright © 2026 Jason Duran Dutton. The [repository research license](../LICENSE) applies unless a specific file carries a different notice. Linked software retains its own license. The manuscript discloses AI-assisted drafting, editing and conceptual illustrations (highlight and Figures 1, 2, 6–9); Figures 3–5 are model-based diagrams; no third-party reference images are licensed by this notice. See [RIGHTS.md](RIGHTS.md).
+The research investigates three complementary design choices: physical hardware arrangements, mathematical encoding relationships, and how encoded states evolve through disturbances. The goal is not to replace quantum error correction. It is to investigate whether avoidable correction requirements can be reduced through encoding and recovery co-design.
+
+<p align="center"><img src="../assets/geometry-aware-qec/qec-geometry.webp" alt="Hardware, encoding and dynamical geometry" width="790"></p>
+
+
+## From a mathematical result to an engineering question
+
+The separate [technical study](../QUANTUM-RECOVERY.md) establishes a sufficient symmetry condition for optimal unitary recovery in a specified four-dimensional logical channel. An asymmetric construction produces an explicit two-Kraus recovery with fidelity 9/32, above every logical unitary's strict upper bound of 1799/6400. It compares recovery classes for the same channel, not competing physical encoders. The achieved fidelity is low, and practical resource savings have not been demonstrated.
+
+<p align="center"><img src="../assets/geometry-aware-qec/qec-certified-comparison.webp" alt="Exact optimum and strict upper bound for general versus unitary recovery" width="790"></p>
+
+
+*Exact model comparison; the unitary upper bound is not an attained optimum.*
+
+## Research roadmap
+
+<p align="center"><img src="../assets/geometry-aware-qec/qec-codesign.webp" alt="Proposed geometry-aware system co-design workflow" width="790"></p>
+
+
+*Proposed workflow; listed outcomes are design objectives, not demonstrated improvements.*
+
+- Extend the mathematical analysis to other models and dimensions.
+- Model realistic losses, disturbance distributions and hardware operations.
+- Compare against established encodings and decoders at matched reliability or matched resource budgets.
+- Measure recovery costs, decoding latency and throughput, auxiliary resources and scaling.
+- Seek independent mathematical review and experimental collaboration before claiming a practical advantage.
+
+<p align="center"><img src="../assets/geometry-aware-qec/qec-validation-roadmap.webp" alt="Proposed roadmap from mathematical results to engineering validation" width="790"></p>
+
+
+*Roadmap illustration. Check marks denote proposed validation objectives, not completed experiments.*
+
+## Explore the evidence
+
+[**Reproduce the recovery calculation →**](../QUANTUM-RECOVERY.md) · [Frozen verification scripts](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/portable) · [Standard QEC benchmark](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/feat/quantum-benchmark-v1/benchmark_pipeline)
+
+The [Aurora paper](https://doi.org/10.1038/s41586-024-08406-9) is relevant external background on modular photonic hardware, not a collaboration or evidence for this model. The [interactive photonics workbench](https://sefi-photonics-workbench.jasondurandutton.chatgpt.site/) is a related educational companion; current service availability has not been checked.
+
+## Draft and rights notice
+
+The full perspective manuscript remains private for faculty review at the author's request. It has not been peer-reviewed or accepted, and no AIU endorsement is represented. Figures 1, 2, 6–9 and the highlight in the full draft are AI-assisted conceptual artwork; Figures 3–5 are model-based or mathematical diagrams. Only selected figures are reproduced in this summary.
+
+[Rights and provenance](RIGHTS.md) · [Portfolio rights and credits](../RIGHTS_AND_LICENSING.md) · [Research programme](../README.md)

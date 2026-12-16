@@ -1,12 +1,20 @@
 # SEFI — Scientific Engineering and Field Integration
 
-Jason Duran Dutton | Independent research | 15 December 2026
+Jason Duran Dutton | Independent research | 16 December 2026
 
 ## The question
 
 Can simple mathematical rules explain how geometry, distinguishable structures and interactions arise, and can understanding those rules help us design better technology?
 
 Think of a stable pattern in a moving fluid. The pattern can be identifiable even while the material moves. This is an analogy, not a proposed identification of particles with fluid vortices. The research asks what conditions permit such structure, what prevents it, and how geometry affects the preservation or recovery of information.
+
+## Current focus: from mathematical structure to useful computation
+
+Two December manuscripts clarify a major direction. The technical study examines oscillator-mediated encoding, disturbance, and recovery; the perspective considers how geometry-aware co-design could address future system-level resource demands. Neither depends on asserting the original field hypothesis, and both retain explicit model limits. The full manuscripts remain private for academic review; the [public technical summary](QUANTUM-RECOVERY.md) and [illustrated perspective](Geometric-QEC/README.md) explain the results and next questions.
+
+<p align="center"><img src="assets/geometry-aware-qec/qec-highlight.webp" alt="Conceptual illustration of quantum geometry and recovery" width="680"></p>
+
+*AI-assisted author artwork, conceptual rather than hardware evidence.*
 
 ## Programme map
 
@@ -33,6 +41,10 @@ SEFI now denotes Scientific Engineering and Field Integration, the umbrella prog
 5. Test proposed applications using their own physical models and independent validation.
 
 Current priorities: admissible-state classification and persistent existence in the worldline model; independent review of geometry-dependent quantum recovery; controlled field-model investigations. See [research status](RESEARCH_STATUS.md) and [directions](Research-Directions.md).
+
+## Navigate the repositories
+
+[Complete repository and branch map](REPOSITORY_MAP.md) · [Rights and figure credits](RIGHTS_AND_LICENSING.md)
 
 ## Academic review
 

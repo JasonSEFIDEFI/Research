@@ -1,5 +1,9 @@
 # Research Directions
 
+## Quantum information research priority — December 16, 2026
+
+The [technical oscillator-mediated recovery study](QUANTUM-RECOVERY.md) and [geometry-aware QEC perspective](Geometric-QEC/README.md) define an independent applied mathematical direction. Extend the symmetry analysis and investigate realistic noise and resource-matched recovery; practical advantages are open questions. The proposed co-design workflow integrates encoding, disturbance, recovery and hardware constraints without assuming the original field hypotheses.
+
 ## Current mathematical priority — December 2, 2026
 
 The current question is whether the audited constrained worldline Hamiltonian admits persistent compatible trajectories with realizable geometry. Follow [SEFI-PY's mathematical roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY) and the [December 1 public milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md).

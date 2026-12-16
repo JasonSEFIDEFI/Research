@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "For a specific result, cite its exact manuscript, checkpoint or frozen commit in addition to this portfolio. Public research deposits are not peer-reviewed publications."
+authors:
+  - family-names: Dutton
+    given-names: Jason Duran
+title: "SEFI Research: Scientific Engineering and Field Integration"
+repository-code: "https://github.com/JasonSEFIDEFI/Research"
+url: "https://github.com/JasonSEFIDEFI/Research"

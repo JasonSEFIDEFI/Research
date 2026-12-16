@@ -2,6 +2,12 @@
 
 Updated December 2, 2026. This repository was renamed from PhD to Research at the author's request. Repository history and existing manuscript status are retained.
 
+## Current applied mathematical focus — December 16, 2026
+
+Two new private, unreviewed manuscripts document the oscillator-mediated recovery study (*Geometry-dependent quantum recovery: Symmetry constraints and nonunitary advantage*, December 14) and a separate faculty-review perspective (*Geometry as a Design Principle for Scalable Quantum Error Correction*). Public resources are the [technical summary and verification package](QUANTUM-RECOVERY.md) and [illustrated engineering research direction](Geometric-QEC/README.md). The latter proposes a resource-aware co-design roadmap; no measured hardware, resource saving or scalable fault-tolerance advantage is established.
+
+The conditional four-label symmetry result and engineered 64-outcome asymmetric example are documented separately from the worldline investigations below. The complete manuscripts remain private for academic review at the author's request. See [publication status](PUBLICATION_REGISTER.md).
+
 ## Current mathematical frontier — December 2, 2026
 
 The active priority is exact constrained Hamiltonian dynamics, Gram realizability, compatibility propagation, and admissible persistent trajectories in the audited worldline model. [SEFI-PY's current roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY#current-mathematical-frontier--december-2-2026) supplies the detailed equations and status.

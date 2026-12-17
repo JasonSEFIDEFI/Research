@@ -16,6 +16,7 @@ This is the central question of my independent research programme. I work from e
 |---|---|
 | Understand the overall purpose and research sequence | [Research programme](RESEARCH_PROGRAMME.md) |
 | Find the strongest results, assumptions and code | [Evidence register](EVIDENCE_REGISTER.md) |
+| Find mathematical results and their assumptions | [Mathematical results catalogue](THEOREM_CATALOGUE.md) |
 | Review manuscripts and publication status | [Publication register](PUBLICATION_REGISTER.md) |
 | Explore **all eleven public repositories** and their branches | [Repository map](REPOSITORY_MAP.md) |
 | Evaluate the methodology or propose collaboration | [Research methodology](RESEARCH_METHODOLOGY.md) · [Collaboration and handoff](Collaboration-and-Handoff.md) |

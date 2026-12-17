@@ -13,3 +13,5 @@
 | L-01 | Traveling vortex-ring calculations and model-specific rest-state obstruction | [September checkpoint](10_DISSERTATION/research_direction_2026_09_23/research_direction_2026_09_23.md); finite-domain evidence, not general stability or physical particle identification. |
 
 The December 14 technical draft and December perspective are private faculty-review manuscripts. Public summaries, diagrams and frozen verification materials are linked above. Originality and independent proof review remain to be assessed. Follow source documents for exact assumptions, derivations, certificates and reproduction instructions. This is a selected index, not a complete theorem catalogue.
+
+[Mathematical results catalogue](THEOREM_CATALOGUE.md)

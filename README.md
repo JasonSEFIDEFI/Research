@@ -6,11 +6,23 @@ How do geometry, dynamics and constraints determine which structures can exist, 
 
 This is the central question of my independent research programme. I work from explicit mathematical models to exact derivation, computational testing and, where possible, independent experimental validation. The programme has related but scientifically distinct tracks: a result in one is not assumed to prove another.
 
+## Start here — SEFI: The Big Picture
+
+> **[Read SEFI: The Big Picture — Original Geometric Framework (PDF)](1.pdf)**
+
+My research began underground, maintaining complex industrial machinery and observing how systems respond to load, deformation, instability and failure. Those observations led me to ask whether geometry and dynamics could provide a common mathematical language for understanding apparently unrelated systems.
+
+This document presents the original research vision: waveform, curvature, tension, correction, fatigue, phase identity and multidimensional geometry, together with proposed experimental and falsification pathways. It explains why the different branches of this programme exist and what I ultimately want to investigate.
+
+**Scientific status:** This is an original conceptual proposal, not an established unified theory. Some derivations require correction, and the proposed cross-domain relationships require independent mathematical and experimental validation. In particular, for the stated sinusoidal waveform, the second spatial derivative is minus the squared wavenumber times the waveform; the correction operator inherits that sign for constant wavenumber. A single sinusoid is not a universal description of dynamics. The original document is preserved unchanged for traceability.
+
+[**Current research programme →**](RESEARCH_PROGRAMME.md) · [**Evidence and limitations →**](EVIDENCE_REGISTER.md) · [Mathematical results](THEOREM_CATALOGUE.md)
+
 <p align="center"><img src="assets/geometry-aware-qec/qec-highlight.webp" alt="Geometry as a design principle for scalable quantum error correction" width="830"></p>
 
 *Conceptual artwork from my December 2026 perspective draft (AI-assisted); not a physical apparatus or scaling demonstration.*
 
-## Start here
+## Research navigation
 
 | I want to… | Go to |
 |---|---|
@@ -70,4 +82,4 @@ I am pursuing a BSIT at American InterContinental University, with the long-term
 
 [Professional portfolio](https://github.com/JasonSEFIDEFI/CV-) · [Résumé](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf) · [Contact](mailto:sefidefi@outlook.com) · [GitHub profile](https://github.com/JasonSEFIDEFI)
 
-_Last navigation review: December 16, 2026. [Rights and figure credits](RIGHTS_AND_LICENSING.md). All scientific artifacts and earlier revisions remain available through their repositories and Git history._
+_Last navigation review: December 17, 2026. [Rights and figure credits](RIGHTS_AND_LICENSING.md). All scientific artifacts and earlier revisions remain available through their repositories and Git history._

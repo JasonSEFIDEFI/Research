@@ -2,6 +2,10 @@
 
 Jason Duran Dutton | Independent research | 16 December 2026
 
+## Original research vision
+
+[**SEFI: The Big Picture — Original Geometric Framework (PDF)**](1.pdf) introduces the proposed operators and the industrial observations that motivated the programme. Read it as a foundational research proposal, not a validated physical theory. The original text includes derivative-sign errors and universal claims that require qualification; the current programme below separates established mathematical results from hypotheses and proposed applications.
+
 ## The question
 
 Can simple mathematical rules explain how geometry, distinguishable structures and interactions arise, and can understanding those rules help us design better technology?

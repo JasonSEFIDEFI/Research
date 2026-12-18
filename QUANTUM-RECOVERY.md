@@ -1,7 +1,7 @@
 # Geometry-dependent quantum recovery
 
 **Symmetry constraints and nonunitary advantage**  
-Jason Duran Dutton · December 14, 2026 technical working draft for academic review
+Jason Duran Dutton · December 18, 2026 research release (CP001–CP014)
 
 Can a reversible logical operation always recover as much quantum coherence as a general trace-preserving operation? This study answers that question for specified channels produced by conditional oscillator dynamics, rather than assuming that a geometry is inherently protective.
 
@@ -10,7 +10,7 @@ Can a reversible logical operation always recover as much quantum coherence as a
 
 *Model-based displacement surfaces from the December 2026 perspective. The saddle is a coordinate description of prescribed displacements, not an independently derived physical field.*
 
-## The model and the two results
+## The model and original results
 
 A four-level logical register couples to two forced harmonic oscillators. Controlled encoding, a common unknown momentum kick, and inverse encoding induce a logical dephasing channel described by a correlation matrix. The recovery acts only on the logical register, with no access to the disturbance outcome or discarded oscillators.
 
@@ -20,11 +20,28 @@ A four-level logical register couples to two forced harmonic oscillators. Contro
 <p align="center"><img src="assets/geometry-aware-qec/qec-certified-comparison.webp" alt="Exact fidelity optimum 9/32 and strict unitary upper bound 1799/6400" width="770"></p>
 
 
-The optimal general recovery entanglement fidelity is **9/32 = 0.28125**. Every logical unitary achieves strictly less than **1799/6400 = 0.28109375**. The certified gap exceeds **1/6400**. The upper bound is not the achieved unitary optimum. Absolute fidelity is low, near the complete-dephasing value of 1/4; the study is not evidence of a practical high-fidelity memory.
+In the original baseline, the optimal general recovery entanglement fidelity is **9/32 = 0.28125**. Every logical unitary achieves strictly less than **1799/6400 = 0.28109375**. The certified gap exceeds **1/6400**. The upper bound is not the achieved unitary optimum. Absolute fidelity is low, near the complete-dephasing value of 1/4; the study is not evidence of a practical high-fidelity memory.
 
 <p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/SEFI-PY/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/figures/manuscript/FIG03_geometry_symmetry.png" alt="Geometry and symmetry" width="800"></p>
 
 *Geometry and symmetry, from the frozen mathematical package.*
+
+## December 18: certified advantage at higher fidelity
+
+The fourteen-checkpoint research cycle extends the original asymmetric example through exact optimization, continuous momentum laws, and a generalized rank-two recovery. The comparison is always between a trace-preserving logical recovery and every logical unitary acting on the same channel, using entanglement fidelity as the objective.
+
+| Checkpoint | Result | Scope |
+|---|---|---|
+| CP003–CP004 | Optimal CPTP fidelity 0.4310933757; exact unitary optimum 0.4248064757 | Fixed correlation family and 8 × 8 kick grid |
+| CP010–CP011 | 1.661023 < t_max < 1.661387; corresponding CPTP optimum between 0.457627875 and 0.457673375 | All probability distributions on the continuous momentum torus, within the fixed original correlation family |
+| CP012–CP013 | **17/32 = 0.53125** optimal CPTP fidelity; unitary optimum bracketed between approximately 0.52888594 and 0.52891621 | New rational rank-two recovery and an exact 13-outcome continuous-momentum construction |
+| CP014 | **Fixed-recovery fidelity > 0.5249 and advantage > 0.00188** | Uniformly for independent Gaussian momentum broadening with 0 ≤ σ ≤ 0.05, under ideal matched control |
+
+For the generalized channel, the certified gap over every logical unitary exceeds **0.0023337**. CP012 establishes the exact CPTP optimum and excludes equality by a unitary; CP013 bounds the global unitary optimum; CP014 extends the comparison uniformly across a continuous range of broadening, not merely a finite set of sampled noise values.
+
+The checks include symbolic primal–dual certificates, interval-arithmetic enclosures, and independent numerical oscillator implementations. CP005–CP008 additionally investigate control and disturbance perturbations in the original family. These are model-specific recovery results, not a proof of fault tolerance or experimental quantum memory performance. The CP012–CP014 channel has higher absolute fidelity than the initial example, but remains far from a high-fidelity logical memory.
+
+[Read the full verification package](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014) · [Successful independent GitHub Actions replay](https://github.com/JasonSEFIDEFI/SEFI-PY/actions/runs/50299009797)
 
 ## Why investigate this now?
 
@@ -32,7 +49,31 @@ The result makes a bounded distinction between recovery classes. It shows why on
 
 The manuscript explicitly relates its correlation-matrix optimization to established work on quantum coherence fraction, robustness and mixed-unitary Schur maps. Novelty and independent proof review remain to be assessed. Numerical oscillator evolution at cutoff 64 agrees with the analytical channel to a recorded maximum matrix-entry discrepancy of 4.91 × 10⁻¹⁵; this is numerical agreement, not a rigorous truncation bound.
 
-## Reproduce this result
+## Reproduce the complete research release
+
+The frozen release is commit [`997957c`](https://github.com/JasonSEFIDEFI/SEFI-PY/commit/997957cc7fcb11343eeec53a5ceb7ec433ad4892). It passed locally on the author's Linux laptop and on a separate GitHub-hosted Linux runner on December 18, 2026. The automated run completed all fourteen checkpoints, including the consolidated audit; regenerated data and logs were uploaded as a workflow artifact.
+
+```bash
+git clone --branch research/aqs-quantum-recovery https://github.com/JasonSEFIDEFI/SEFI-PY.git
+cd SEFI-PY
+git checkout 997957cc7fcb11343eeec53a5ceb7ec433ad4892
+cd research/quantum_recovery/cp001-cp014
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+bash run_all.sh
+```
+
+The scripts run in an isolated output directory and leave the committed reference results intact. Expect `PASS: COMPLETE CP001-CP014 REPRODUCTION`. Python 3.12 and the dependencies listed in the release are required. Linux has been verified; a native Windows or macOS replay of this full package has not yet been established. Windows users can use a Linux environment such as WSL for the Bash runner.
+
+- [Pinned source, certificates, and reference data](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014)
+- [Workflow run and job log](https://github.com/JasonSEFIDEFI/SEFI-PY/actions/runs/50299009797)
+- [Regenerated results artifact](https://github.com/JasonSEFIDEFI/SEFI-PY/actions/runs/50299009797/artifacts/17228625167) (GitHub retention applies)
+- [Frozen repository ZIP](https://github.com/JasonSEFIDEFI/SEFI-PY/archive/997957cc7fcb11343eeec53a5ceb7ec433ad4892.zip)
+
+A passing automated replay checks the supplied calculations and assertions; it is not an independent human proof audit, peer review, or hardware validation.
+
+## Original baseline reproduction (historical)
 
 - [Frozen research evidence](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery)
 - [Portable verification software](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/portable)
@@ -66,10 +107,10 @@ python verify_oscillator.py
 
 Expect AQS-010A through AQS-010D PASS, 64 disturbance outcomes, two recovery Kraus operators and fidelity converging to 0.28125. The exact script checks the analytical certificate; the oscillator script checks numerical convergence, not a rigorous truncation bound. The original environment is documented in ENVIRONMENT.txt. Installation requires internet access. Linux execution was previously verified in an existing environment; fresh installations and Windows/macOS remain untested.
 
-## Academic status and next question
+## Academic status and collaboration
 
-The full December 14 technical manuscript is a private working draft for academic review; the public verification package above contains the supporting certificates and source. No journal acceptance, independent review or hardware validation is represented. The broader original SEFI hypotheses are not required for reproduction.
+The technical manuscript and perspective article remain private working drafts for academic review. The public verification package contains the supporting certificates and source. No journal acceptance, independent human review or hardware validation is represented. The broader original SEFI hypotheses are not required for reproduction.
 
-Next investigate less strongly dephasing noise, realistic photonic disturbances, implementation costs and access to auxiliary measurements. See [the system-design perspective](Geometric-QEC/README.md) for the separate engineering roadmap.
+I invite researchers and engineers to reproduce the results, challenge the proofs, and investigate how geometry-aware recovery can complement established quantum error-correcting codes. My long-term objective is practical fault-tolerant quantum error correction. The next research questions are realistic noise models, recovery implementation cost, repeated correction cycles, logical error suppression, and integration with established codes. Please report discrepancies or propose collaboration through [the project issues](https://github.com/JasonSEFIDEFI/SEFI-PY/issues). See [the system-design perspective](Geometric-QEC/README.md) for the separate engineering roadmap.
 
 [Return to the programme](README.md) · [Figure rights](RIGHTS_AND_LICENSING.md) · [Publication register](PUBLICATION_REGISTER.md)

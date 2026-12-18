@@ -79,13 +79,13 @@ When does geometry permit optimal unitary recovery, and when is a more general r
 
 The [technical study](QUANTUM-RECOVERY.md) uses a four-level register coupled to two harmonic oscillators; the [perspective article](Geometric-QEC/README.md) asks how such bounded results can guide hardware-aware design. Both full manuscripts remain private working drafts for academic review.
 
-The recorded four-dimensional example gives optimal entanglement fidelity **9/32**, with every logical unitary strictly below **1799/6400**. The certified difference exceeds 1/6400. It is a mathematical result for a specific channel; absolute fidelity is low, and neither fault tolerance nor hardware resource savings has been demonstrated.
+The December 18 CP001–CP014 research release establishes an exact optimal general-recovery entanglement fidelity of **17/32 = 0.53125** for a constructed four-level channel, with a certified advantage **greater than 0.0023337 over every logical unitary**. Under the specified independent Gaussian momentum broadening (0 ≤ σ ≤ 0.05) and ideal matched control, the fixed recovery retains fidelity above 0.5249 and a certified advantage above 0.00188. The original 9/32 baseline remains available for comparison. All fourteen checkpoints have been reproduced on a separate GitHub-hosted Linux runner. This is a model-specific mathematical result, not a demonstration of practical fault tolerance, hardware resource savings, or superiority over existing error-correcting codes. I welcome independent proof review, replication, and collaboration on realistic noise and code integration.
 
 <p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/SEFI-PY/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/figures/manuscript/FIG03_geometry_symmetry.png" alt="Geometry and symmetry in conditional quantum recovery" width="800"></p>
 
 *Model-based figure exploring the symmetry conditions of recovery. See the frozen source for assumptions.*
 
-[**Result and reproduction guide →**](QUANTUM-RECOVERY.md) · [Frozen evidence](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery) · [Perspective for faculty consultation](Geometric-QEC/README.md) · [Standard QEC benchmark](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/feat/quantum-benchmark-v1/benchmark_pipeline)
+[**Result and reproduction guide →**](QUANTUM-RECOVERY.md) · [CP001–CP014 frozen evidence](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014) · [Successful replay](https://github.com/JasonSEFIDEFI/SEFI-PY/actions/runs/50299009797) · [Perspective for faculty consultation](Geometric-QEC/README.md) · [Standard QEC benchmark](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/feat/quantum-benchmark-v1/benchmark_pipeline)
 
 ### Mathematical foundations and dynamics
 
@@ -115,4 +115,4 @@ I am pursuing a BSIT at American InterContinental University, with the long-term
 
 [Professional portfolio](https://github.com/JasonSEFIDEFI/CV-) · [Résumé](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf) · [Contact](mailto:sefidefi@outlook.com) · [GitHub profile](https://github.com/JasonSEFIDEFI)
 
-_Last navigation review: December 17, 2026. [Rights and figure credits](RIGHTS_AND_LICENSING.md). All scientific artifacts and earlier revisions remain available through their repositories and Git history._
+_Last navigation review: December 18, 2026. [Rights and figure credits](RIGHTS_AND_LICENSING.md). All scientific artifacts and earlier revisions remain available through their repositories and Git history._

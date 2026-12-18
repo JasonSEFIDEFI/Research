@@ -51,7 +51,7 @@ Related historical author manuscripts: [Unified framework (PDF)](https://github.
 
 [**Current research programme →**](RESEARCH_PROGRAMME.md) · [**Evidence and limitations →**](EVIDENCE_REGISTER.md) · [Mathematical results](THEOREM_CATALOGUE.md)
 
-<p align="center"><img src="assets/geometry-aware-qec/qec-highlight.webp" alt="Geometry as a design principle for scalable quantum error correction" width="830"></p>
+<p align="center"><img src="assets/geometry-aware-qec/cp014-neon-graphical-abstract.webp" alt="Prescribed saddle coordinate, reconstructed CP012 channel, and CP012–CP014 recovery certificates" width="830"></p>
 
 *Conceptual artwork from my December 2026 perspective draft (AI-assisted); not a physical apparatus or scaling demonstration.*
 
@@ -79,7 +79,7 @@ When does geometry permit optimal unitary recovery, and when is a more general r
 
 The [technical study](QUANTUM-RECOVERY.md) uses a four-level register coupled to two harmonic oscillators; the [perspective article](Geometric-QEC/README.md) asks how such bounded results can guide hardware-aware design. Both full manuscripts remain private working drafts for academic review.
 
-The December 18 CP001–CP014 research release establishes an exact optimal general-recovery entanglement fidelity of **17/32 = 0.53125** for a constructed four-level channel, with a certified advantage **greater than 0.0023337 over every logical unitary**. Under the specified independent Gaussian momentum broadening (0 ≤ σ ≤ 0.05) and ideal matched control, the fixed recovery retains fidelity above 0.5249 and a certified advantage above 0.00188. The original 9/32 baseline remains available for comparison. All fourteen checkpoints have been reproduced on a separate GitHub-hosted Linux runner. This is a model-specific mathematical result, not a demonstration of practical fault tolerance, hardware resource savings, or superiority over existing error-correcting codes. I welcome independent proof review, replication, and collaboration on realistic noise and code integration.
+The December 18 CP001–CP014 research release establishes an exact optimal general-recovery entanglement fidelity of **17/32 = 0.53125** for a constructed four-level channel, with a certified advantage **greater than 0.0023337 over every logical unitary**. Under the specified independent Gaussian momentum broadening (0 ≤ σ ≤ 0.05) and ideal matched control, the fixed recovery retains fidelity above 0.5249 and a certified advantage above 0.00188. The original 9/32 baseline remains available for comparison. All 13 checkpoint directories plus the consolidated CP001–CP008 audit (CP009 stage) have been reproduced on a separate GitHub-hosted Linux runner. This is a model-specific mathematical result, not a demonstration of practical fault tolerance, hardware resource savings, or superiority over existing error-correcting codes. I welcome independent proof review, replication, and collaboration on realistic noise and code integration.
 
 <p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/SEFI-PY/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/figures/manuscript/FIG03_geometry_symmetry.png" alt="Geometry and symmetry in conditional quantum recovery" width="800"></p>
 

@@ -15,3 +15,16 @@ These web display derivatives were resized (maximum 1400 × 1000 pixels) and enc
 | [qec-validation-roadmap.webp](qec-validation-roadmap.webp) | Figure 8 · AI-assisted conceptual validation roadmap | `word/media/image11.png` | `cf4710e19364b7fdaa8a6aa4070acf503f4eafd33046a909e5a4ec19eb6da192` | `6da25e0b2025d9b93eb5058303f569f081399439408b16d65343f1f01ab4df66` |
 
 Copyright © 2026 Jason Duran Dutton to the extent rights subsist in author-owned materials. No exclusive copyright in purely machine-generated elements is asserted. These figures are subject to the existing [Research portfolio license](../../LICENSE) and [specific rights and provenance](../../Geometric-QEC/RIGHTS.md). No new license grant, hardware manufacturing license, or third-party endorsement is implied.
+
+## December 18 CP014 neon edition
+
+Selected web display derivatives from the current private AIU perspective, resized to at most 1500 × 950 pixels. The new artwork is programmatically generated with AI assistance; plots use the prescribed analytic model and CP012–CP014 data. No simulated or measured hardware data are implied. Original author submission files remain private. Existing rights terms above apply.
+
+| Display asset | Meaning | SHA-256 |
+|---|---|---|
+| [cp014-neon-graphical-abstract.webp](cp014-neon-graphical-abstract.webp) | Graphical abstract: model and certified results | `d8683856eb46e8be9e3603c2a167c21be24e3587ec68f4ae968d16f809ff9c59` |
+| [cp014-neon-bottleneck.webp](cp014-neon-bottleneck.webp) | System resource relationships, schematic | `3b79cbdf3ccf7442d310fb314d97eff0c14ed31880784b7ea3d4dea0f796fa81` |
+| [cp014-neon-sefi-to-qec.webp](cp014-neon-sefi-to-qec.webp) | SEFI motivation to conventional QM, schematic | `43c382bbf24bd1d32a3d27046593a89cedab0f9d2baf67618cada6e54fc36090` |
+| [cp014-neon-displacements.webp](cp014-neon-displacements.webp) | Analytic displacement coordinate surfaces | `0c21995d17160c9a8c4d4cc032f26748f07582d7eeffd705eb54ee659e92e8ba` |
+| [cp014-neon-channel.webp](cp014-neon-channel.webp) | Exact CP012 phase law and channel magnitudes | `11a36a4d836ceb283c28faa76da49ecc9157766ca35c758bf6ac1fffb3c067be` |
+| [cp014-neon-certificates.webp](cp014-neon-certificates.webp) | CP013/CP014 interval-certified comparisons | `b679411e6777886ade7402ef2c37d403c2d1b1e72272b39351ee4903d7845388` |

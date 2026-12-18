@@ -5,7 +5,7 @@ Jason Duran Dutton · December 18, 2026 research release (CP001–CP014)
 
 Can a reversible logical operation always recover as much quantum coherence as a general trace-preserving operation? This study answers that question for specified channels produced by conditional oscillator dynamics, rather than assuming that a geometry is inherently protective.
 
-<p align="center"><img src="assets/geometry-aware-qec/qec-displacement-surfaces.webp" alt="Dimensionless displacement surfaces and four asymmetric force labels" width="820"></p>
+<p align="center"><img src="assets/geometry-aware-qec/cp014-neon-displacements.webp" alt="Dimensionless displacement surfaces and four asymmetric force labels" width="820"></p>
 
 
 *Model-based displacement surfaces from the December 2026 perspective. The saddle is a coordinate description of prescribed displacements, not an independently derived physical field.*
@@ -28,7 +28,7 @@ In the original baseline, the optimal general recovery entanglement fidelity is 
 
 ## December 18: certified advantage at higher fidelity
 
-The fourteen-checkpoint research cycle extends the original asymmetric example through exact optimization, continuous momentum laws, and a generalized rank-two recovery. The comparison is always between a trace-preserving logical recovery and every logical unitary acting on the same channel, using entanglement fidelity as the objective.
+The CP001–CP014 research cycle extends the original asymmetric example through exact optimization, continuous momentum laws, and a generalized rank-two recovery. The comparison is always between a trace-preserving logical recovery and every logical unitary acting on the same channel, using entanglement fidelity as the objective.
 
 | Checkpoint | Result | Scope |
 |---|---|---|
@@ -36,6 +36,14 @@ The fourteen-checkpoint research cycle extends the original asymmetric example t
 | CP010–CP011 | 1.661023 < t_max < 1.661387; corresponding CPTP optimum between 0.457627875 and 0.457673375 | All probability distributions on the continuous momentum torus, within the fixed original correlation family |
 | CP012–CP013 | **17/32 = 0.53125** optimal CPTP fidelity; unitary optimum bracketed between approximately 0.52888594 and 0.52891621 | New rational rank-two recovery and an exact 13-outcome continuous-momentum construction |
 | CP014 | **Fixed-recovery fidelity > 0.5249 and advantage > 0.00188** | Uniformly for independent Gaussian momentum broadening with 0 ≤ σ ≤ 0.05, under ideal matched control |
+
+<p align="center"><img src="assets/geometry-aware-qec/cp014-neon-channel.webp" alt="Thirteen exact CP012 probability-weighted phase-pair outcomes and correlation-matrix magnitudes" width="800"></p>
+
+*The reconstructed channel uses exact complex entries; magnitudes are displayed to two decimals. The disturbance is engineered, not measured.*
+
+<p align="center"><img src="assets/geometry-aware-qec/cp014-neon-certificates.webp" alt="Certified unbroadened recovery comparison and uniform broadening advantage" width="800"></p>
+
+*Conservative outward-rounded phase-torus enclosure and interval-certified Gaussian-broadening bounds.*
 
 For the generalized channel, the certified gap over every logical unitary exceeds **0.0023337**. CP012 establishes the exact CPTP optimum and excludes equality by a unitary; CP013 bounds the global unitary optimum; CP014 extends the comparison uniformly across a continuous range of broadening, not merely a finite set of sampled noise values.
 
@@ -47,11 +55,11 @@ The checks include symbolic primal–dual certificates, interval-arithmetic encl
 
 The result makes a bounded distinction between recovery classes. It shows why one should analyze the encoding and the disturbance together before choosing a recovery strategy. It does **not** establish that arbitrary asymmetry yields an advantage, that saddle curvature itself is protective, that the constructed distribution is realistic environmental noise, or that hardware resource overhead is reduced.
 
-The manuscript explicitly relates its correlation-matrix optimization to established work on quantum coherence fraction, robustness and mixed-unitary Schur maps. Novelty and independent proof review remain to be assessed. Numerical oscillator evolution at cutoff 64 agrees with the analytical channel to a recorded maximum matrix-entry discrepancy of 4.91 × 10⁻¹⁵; this is numerical agreement, not a rigorous truncation bound.
+The manuscript explicitly relates its correlation-matrix optimization to established work on quantum coherence fraction, robustness and mixed-unitary Schur maps. Novelty and independent proof review remain to be assessed. For CP014, independent finite-basis oscillator propagation at cutoff 64 per mode agrees with the analytical channel to about 2.24 × 10⁻¹⁴ maximum computed entrywise discrepancy at both broadening endpoints. This is numerical agreement, not a rigorous truncation bound.
 
 ## Reproduce the complete research release
 
-The frozen release is commit [`997957c`](https://github.com/JasonSEFIDEFI/SEFI-PY/commit/997957cc7fcb11343eeec53a5ceb7ec433ad4892). It passed locally on the author's Linux laptop and on a separate GitHub-hosted Linux runner on December 18, 2026. The automated run completed all fourteen checkpoints, including the consolidated audit; regenerated data and logs were uploaded as a workflow artifact.
+The frozen release is commit [`997957c`](https://github.com/JasonSEFIDEFI/SEFI-PY/commit/997957cc7fcb11343eeec53a5ceb7ec433ad4892). It passed locally on the author's Linux laptop and on a separate GitHub-hosted Linux runner on December 18, 2026. The automated run completed 13 checkpoint directories (CP001–CP008 and CP010–CP014) plus the consolidated CP001–CP008 audit (CP009 stage); regenerated data and logs were uploaded as a workflow artifact.
 
 ```bash
 git clone --branch research/aqs-quantum-recovery https://github.com/JasonSEFIDEFI/SEFI-PY.git

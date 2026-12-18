@@ -6,6 +6,24 @@ How do geometry, dynamics and constraints determine which structures can exist, 
 
 This is the central question of my independent research programme. I work from explicit mathematical models to exact derivation, computational testing and, where possible, independent experimental validation. The programme has related but scientifically distinct tracks: a result in one is not assumed to prove another.
 
+## The Original SEFI Hypothesis
+
+> **Could the apparent multiplicity of the physical universe emerge from the geometry and dynamics of a single underlying entity?**
+
+The original hypothesis proposes that a single continuous geometric entity can underlie apparently distinct physical entities. In its initial GWFM formulation, the electron and positron are proposed to be differently time-oriented segments of a continuous worldline, with the electron field arising from an ensemble of admissible trajectories. SEFI introduces geometric identity and stability; DEFI investigates how identity and worldline dynamics might be coupled.
+
+The broader question driving my research is whether geometry, distinguishable entities, persistent structures and their interactions can emerge from a minimally constrained mathematical foundation rather than being imposed in advance.
+
+The programme seeks to determine:
+
+- Whether geometry can emerge from underlying dynamics.
+- Whether distinguishable entities can emerge without assuming them beforehand.
+- Whether interactions can arise through geometric relationships.
+- Whether phase, coherence and stability can account for persistent identifiable structures.
+- Whether these mathematical principles can inform practical engineering and computation.
+
+**This is an open hypothesis, not a demonstrated description of the universe.** The original GWFM model assumes a spacetime background; deriving spacetime itself is a further research objective. The single-worldline interpretation, field emergence and agreement with quantum field theory remain to be established. My goal is to determine what can be derived, tested, or ruled out.
+
 ## Start here — SEFI: The Big Picture
 
 > **[Read SEFI: The Big Picture — Original Geometric Framework (PDF)](1.pdf)**
@@ -15,6 +33,21 @@ My research began underground, maintaining complex industrial machinery and obse
 This document presents the original research vision: waveform, curvature, tension, correction, fatigue, phase identity and multidimensional geometry, together with proposed experimental and falsification pathways. It explains why the different branches of this programme exist and what I ultimately want to investigate.
 
 **Scientific status:** This is an original conceptual proposal, not an established unified theory. Some derivations require correction, and the proposed cross-domain relationships require independent mathematical and experimental validation. In particular, for the stated sinusoidal waveform, the second spatial derivative is minus the squared wavenumber times the waveform; the correction operator inherits that sign for constant wavenumber. A single sinusoid is not a universal description of dynamics. The original document is preserved unchanged for traceability.
+
+## Foundational manuscripts — recommended reading order
+
+These are already-public author manuscripts documenting the original hypothesis and its mathematical development, not verified peer-reviewed publications.
+
+| Manuscript | Role in the programme |
+|---|---|
+| **[Geometric Worldline Foundations of the Electron Field (GWFM)](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/gwfm/gwfm.pdf)** | Original continuous-worldline hypothesis for electron and positron appearances and field emergence. |
+| **[SEFI: The Single Entity Field Interpretation — Formal Mathematical Construction](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/sefi/sefi.pdf)** | Origin, Authorship, Sovereignty and Warp Expression; proposed geometric identity and invariance. |
+| **[Dynamic Entity Field Integration (DEFI): A Coupled Lagrangian Construction Unifying SEFI Identity and GWFM Geometry](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/DEFI/DEFI_Formal_Construction.pdf)** | Proposed variational coupling of identity-space and worldline geometry. |
+| **[Worldline geometry and layered identity dynamics: A conditional variational framework for GWFM, SEFI, and DEFI](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/research-updates/2026-10-18/unified-jmp/unified-manuscript.pdf)** | Later classical consolidation separating assumptions, conditional derivations and unresolved claims. |
+
+Related historical author manuscripts: [Unified framework (PDF)](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/unified/unified.pdf) · [Displacement-Engineered Warp Fields (PDF)](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/warp-sefi/aip-advances-submission/Warp.pdf) · [Geometric Photonic Quantum Error Correction via SEFI, GWFM, and DEFI (PDF)](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/photonic-qec-full/photonic-qec-full.pdf).
+
+[Complete manuscript archive](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts) · [Publication status](PUBLICATION_REGISTER.md). The current December quantum recovery and QEC perspective manuscripts remain private; their public summaries are linked below.
 
 [**Current research programme →**](RESEARCH_PROGRAMME.md) · [**Evidence and limitations →**](EVIDENCE_REGISTER.md) · [Mathematical results](THEOREM_CATALOGUE.md)
 

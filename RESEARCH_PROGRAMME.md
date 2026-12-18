@@ -2,6 +2,16 @@
 
 Jason Duran Dutton | Independent research | 16 December 2026
 
+## The original hypothesis
+
+**Could the apparent multiplicity of the physical universe emerge from the geometry and dynamics of a single underlying entity?**
+
+The initial GWFM hypothesis proposes one continuous geometric worldline underlying electron and positron appearances. SEFI proposes geometric identity and stability, and DEFI investigates dynamical coupling between identity and geometry. The broader aim is to explore whether geometry, distinguishable structures and interactions can arise from a minimally constrained foundation.
+
+This is an open research hypothesis. The current worldline models assume spacetime; its emergence and recovery of quantum field theory remain unresolved.
+
+[**Original hypothesis and foundational manuscript reading order →**](README.md#the-original-sefi-hypothesis) · [**Direct manuscript links →**](README.md#foundational-manuscripts--recommended-reading-order)
+
 ## Original research vision
 
 [**SEFI: The Big Picture — Original Geometric Framework (PDF)**](1.pdf) introduces the proposed operators and the industrial observations that motivated the programme. Read it as a foundational research proposal, not a validated physical theory. The original text includes derivative-sign errors and universal claims that require qualification; the current programme below separates established mathematical results from hypotheses and proposed applications.

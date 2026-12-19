@@ -4,7 +4,12 @@
 
 ## Watch the research overview
 
-[![Play the narrated SEFI quantum error correction research explainer (2 minutes 45 seconds)](https://raw.githubusercontent.com/JasonSEFIDEFI/Research/7fabcb8a8d0f19bc72d9fab54b762d2e25f99af4/assets/video/sefi-explainer-preview.jpg)](https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6)
+<details>
+<summary><strong>Click the neon preview to open the video player</strong><br><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/7fabcb8a8d0f19bc72d9fab54b762d2e25f99af4/assets/video/sefi-explainer-preview.jpg" alt="Geometry as a design principle for scalable quantum error correction — click to open the 2-minute 45-second video" width="960"></summary>
+
+https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6
+
+</details>
 
 **[▶ Watch the video (2:45)](https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6)** · [1080p original (download)](https://github.com/JasonSEFIDEFI/Research/blob/675f12aa4424d387e153fddea8e73ac11100ae1e/assets/video/sefi_explainer_1080p30.mp4) · [Read the illustrated research perspective](https://github.com/JasonSEFIDEFI/Research/blob/main/Geometric-QEC/README.md) · [Reproduce the CP001–CP014 mathematics](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014)
 

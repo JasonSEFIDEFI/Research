@@ -5,7 +5,7 @@
 ## Watch the research overview
 
 <details>
-<summary><strong>Click the neon preview to open the video player</strong><br><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/7fabcb8a8d0f19bc72d9fab54b762d2e25f99af4/assets/video/sefi-explainer-preview.jpg" alt="Geometry as a design principle for scalable quantum error correction — click to open the 2-minute 45-second video" width="960"></summary>
+<summary><strong>▶ Open the video player (2:45)</strong><br><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/7fabcb8a8d0f19bc72d9fab54b762d2e25f99af4/assets/video/sefi-explainer-preview.jpg" alt="Geometry as a design principle for scalable quantum error correction — narrated research video cover" width="960"></summary>
 
 https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6
 

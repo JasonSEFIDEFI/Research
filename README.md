@@ -2,6 +2,16 @@
 
 **Scientific Engineering and Field Integration · Jason Duran Dutton**
 
+## Watch the research overview
+
+[![Play the narrated SEFI quantum error correction research explainer (2 minutes 45 seconds)](https://raw.githubusercontent.com/JasonSEFIDEFI/Research/7fabcb8a8d0f19bc72d9fab54b762d2e25f99af4/assets/video/sefi-explainer-preview.jpg)](https://github.com/JasonSEFIDEFI/Research/blob/675f12aa4424d387e153fddea8e73ac11100ae1e/assets/video/sefi_explainer_1080p30.mp4)
+
+**[▶ Watch the full 1080p video (2:45)](https://github.com/JasonSEFIDEFI/Research/blob/675f12aa4424d387e153fddea8e73ac11100ae1e/assets/video/sefi_explainer_1080p30.mp4)** · [Read the illustrated research perspective](https://github.com/JasonSEFIDEFI/Research/blob/main/Geometric-QEC/README.md) · [Reproduce the CP001–CP014 mathematics](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014)
+
+From the original geometric SEFI hypothesis to geometry-aware quantum error correction and exact, model-specific recovery certificates. This narrated introduction explains the motivation and the path toward independently testable research; practical fault tolerance remains a research goal.
+
+---
+
 How do geometry, dynamics and constraints determine which structures can exist, persist or carry information? Can the answers help us design better technology?
 
 This is the central question of my independent research programme. I work from explicit mathematical models to exact derivation, computational testing and, where possible, independent experimental validation. The programme has related but scientifically distinct tracks: a result in one is not assumed to prove another.

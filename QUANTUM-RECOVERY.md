@@ -1,7 +1,10 @@
 # Geometry-dependent quantum recovery
 
-**Symmetry constraints and nonunitary advantage**  
-Jason Duran Dutton · December 18, 2026 research release (CP001–CP014)
+**Certified separation between mixed-unitary and general quantum operations**  
+Jason Duran Dutton · December 18, 2026 research release (CP001–CP014)  
+Submitted to *AVS Quantum Science*, December 20, 2026 (AQS26-AR-00298; receipt confirmed, no acceptance claimed).
+
+**[▶ Watch the narrated manuscript overview](https://raw.githubusercontent.com/JasonSEFIDEFI/Research/main/assets/video/geometry-dependent-quantum-recovery.mp4)** · [MP4 file](assets/video/geometry-dependent-quantum-recovery.mp4) · [Transcript](assets/video/geometry-dependent-quantum-recovery-transcript.md)
 
 Can a reversible logical operation always recover as much quantum coherence as a general trace-preserving operation? This study answers that question for specified channels produced by conditional oscillator dynamics, rather than assuming that a geometry is inherently protective.
 
@@ -15,7 +18,8 @@ Can a reversible logical operation always recover as much quantum coherence as a
 A four-level logical register couples to two forced harmonic oscillators. Controlled encoding, a common unknown momentum kick, and inverse encoding induce a logical dephasing channel described by a correlation matrix. The recovery acts only on the logical register, with no access to the disturbance outcome or discarded oscillators.
 
 1. **Symmetric encoding:** reversal-conjugation symmetry of the four-dimensional correlation matrix is sufficient for an optimal diagonal unitary recovery. Rectangular force labels satisfy the condition for arbitrary distributions of common momentum kicks. It is a sufficient condition, not a necessary condition.
-2. **Asymmetric encoding:** four specified asymmetric labels and a constructed 64-outcome momentum distribution realize an example in which an explicit two-Kraus recovery outperforms every unitary recovery on the same logical channel.
+2. **Symmetric disturbance law:** If the correlation matrix is diagonally unitarily equivalent to a real correlation matrix and d ≤ 5, a logical unitary is optimal. In the four-level model, a single shifted Gaussian law cannot yield a strict separation. This is sufficient, not necessary.
+3. **Asymmetric encoding:** four specified asymmetric labels and a constructed 64-outcome momentum distribution realize an example in which an explicit two-Kraus recovery outperforms every unitary recovery on the same logical channel.
 
 <p align="center"><img src="assets/geometry-aware-qec/qec-certified-comparison.webp" alt="Exact fidelity optimum 9/32 and strict unitary upper bound 1799/6400" width="770"></p>
 
@@ -117,7 +121,7 @@ Expect AQS-010A through AQS-010D PASS, 64 disturbance outcomes, two recovery Kra
 
 ## Academic status and collaboration
 
-The technical manuscript and perspective article remain private working drafts for academic review. The public verification package contains the supporting certificates and source. No journal acceptance, independent human review or hardware validation is represented. The broader original SEFI hypotheses are not required for reproduction.
+The technical manuscript was submitted to *AVS Quantum Science* on December 20, 2026 (AQS26-AR-00298; journal receipt confirmed). Its full text remains private. The separate perspective article remains a private working draft for academic review. The public verification package contains the supporting certificates and source. No journal acceptance, independent human review or hardware validation is represented. The broader original SEFI hypotheses are not required for reproduction.
 
 I invite researchers and engineers to reproduce the results, challenge the proofs, and investigate how geometry-aware recovery can complement established quantum error-correcting codes. My long-term objective is practical fault-tolerant quantum error correction. The next research questions are realistic noise models, recovery implementation cost, repeated correction cycles, logical error suppression, and integration with established codes. Please report discrepancies or propose collaboration through [the project issues](https://github.com/JasonSEFIDEFI/SEFI-PY/issues). See [the system-design perspective](Geometric-QEC/README.md) for the separate engineering roadmap.
 

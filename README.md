@@ -11,7 +11,14 @@ How do geometry, dynamics, and constraints determine which structures can persis
 **Certified separation between mixed-unitary and general quantum operations**  
 Submitted to *AVS Quantum Science*, December 20, 2026 — manuscript AQS26-AR-00298. Submission is not acceptance or peer review.
 
-[Technical summary and reproducibility package](QUANTUM-RECOVERY.md) · [Narration transcript](assets/video/geometry-dependent-quantum-recovery-transcript.md)
+<details>
+<summary><strong>▶ Open the narrated manuscript video player (3:34)</strong><br><img src="assets/video/geometry-dependent-quantum-recovery-preview.jpg" alt="Geometry-dependent quantum recovery — exact optimal general-recovery fidelity 17/32 and certified gap greater than 0.0023337" width="900"></summary>
+
+https://github.com/user-attachments/assets/e73296ea-9f51-4a7f-a20d-60358bad0dcb
+
+</details>
+
+**[▶ Watch the narrated manuscript video (3:34)](https://github.com/user-attachments/assets/e73296ea-9f51-4a7f-a20d-60358bad0dcb)** · [1080p MP4 file](assets/video/geometry-dependent-quantum-recovery.mp4) · [Transcript](assets/video/geometry-dependent-quantum-recovery-transcript.md)
 
 The study asks when a logical unitary is sufficient for optimal quantum recovery, and when a more general operation can do strictly better on the same channel.
 

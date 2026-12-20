@@ -4,7 +4,7 @@
 Jason Duran Dutton · December 18, 2026 research release (CP001–CP014)  
 Submitted to *AVS Quantum Science*, December 20, 2026 (AQS26-AR-00298; receipt confirmed, no acceptance claimed).
 
-**[▶ Watch the narrated manuscript overview](https://github.com/user-attachments/assets/bc4959b7-e406-4934-8b57-a0751ec390e4)** · [MP4 file](assets/video/geometry-dependent-quantum-recovery.mp4) · [Transcript](assets/video/geometry-dependent-quantum-recovery-transcript.md)
+[Narration transcript](assets/video/geometry-dependent-quantum-recovery-transcript.md)
 
 Can a reversible logical operation always recover as much quantum coherence as a general trace-preserving operation? This study answers that question for specified channels produced by conditional oscillator dynamics, rather than assuming that a geometry is inherently protective.
 

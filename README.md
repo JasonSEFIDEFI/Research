@@ -6,6 +6,14 @@ How do geometry, dynamics, and constraints determine which structures can persis
 
 [Research programme](RESEARCH_PROGRAMME.md) · [Evidence and limitations](EVIDENCE_REGISTER.md) · [Publication register](PUBLICATION_REGISTER.md) · [Repository map](REPOSITORY_MAP.md)
 
+## Education initiative — ITQEC
+
+**[ITQEC: Quantum Information Technology and Error Correction](https://github.com/JasonSEFIDEFI/ITQEC)** is a geometry-first curriculum-development initiative connecting quantum information science, IT, software engineering and reproducible research. Its central goal is to teach students how to reason about structure, transformations, invariants, disturbance and recovery—not to require acceptance of any original physical hypothesis.
+
+[Educational philosophy](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/docs/EDUCATIONAL_PHILOSOPHY.md) · [Proposed graduate curriculum](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/curriculum/PROGRAM.md) · [Faculty collaboration proposal](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/docs/FACULTY_PROPOSAL.md) · [Try the first lab](https://github.com/JasonSEFIDEFI/ITQEC/tree/main/labs/001-code-subspaces)
+
+The project is an independent educational proposal; university approval and formal program adoption have not been obtained.
+
 ## Featured research — Geometry-dependent quantum recovery
 
 **Certified separation between mixed-unitary and general quantum operations**  

@@ -4,6 +4,10 @@
 Jason Duran Dutton · December 18, 2026 research release (CP001–CP014)  
 Submitted to *AVS Quantum Science*, December 20, 2026 (AQS26-AR-00298; receipt confirmed, no acceptance claimed).
 
+## Mathematical assumptions and independence
+
+The recovery theorem, channel constructions, optimization and certificates are formulated within standard quantum mechanics and quantum information theory. The specified conditional oscillator encoding, momentum disturbance law and recovery objective are the model assumptions. No postulate from the original SEFI, GWFM or DEFI physical hypotheses is required for these derivations or for reproducing the computational results. The QEC work consequently stands as a separate mathematical investigation; it does not establish the original physical hypotheses.
+
 <details>
 <summary><strong>▶ Open the narrated manuscript video player (3:34)</strong><br><img src="assets/video/geometry-dependent-quantum-recovery-preview.jpg" alt="Geometry-dependent quantum recovery — narrated manuscript overview" width="900"></summary>
 

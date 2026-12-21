@@ -19,6 +19,8 @@ The project is an independent educational proposal; university approval and form
 **Certified separation between mixed-unitary and general quantum operations**  
 Submitted to *AVS Quantum Science*, December 20, 2026 — manuscript AQS26-AR-00298. Submission is not acceptance or peer review.
 
+**Mathematical independence.** The geometry-dependent quantum recovery results are derived in standard quantum mechanics using explicitly specified oscillator dynamics, quantum channels and completely positive trace-preserving recovery maps. Their mathematical validity is independent of the original SEFI, GWFM and DEFI physical hypotheses. The recovery results can be evaluated on their own assumptions, derivations and reproducibility evidence; they neither require nor establish those hypotheses.
+
 <details>
 <summary><strong>▶ Open the narrated manuscript video player (3:34)</strong><br><img src="assets/video/geometry-dependent-quantum-recovery-preview.jpg" alt="Geometry-dependent quantum recovery — exact optimal general-recovery fidelity 17/32 and certified gap greater than 0.0023337" width="900"></summary>
 

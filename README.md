@@ -6,11 +6,11 @@ How do geometry, dynamics, and constraints determine which structures can persis
 
 [Research programme](RESEARCH_PROGRAMME.md) · [Evidence and limitations](EVIDENCE_REGISTER.md) · [Publication register](PUBLICATION_REGISTER.md) · [Repository map](REPOSITORY_MAP.md)
 
-## Education initiative — ITQEC
+## Education initiative — QIT
 
-**[ITQEC: Quantum Information Technology and Error Correction](https://github.com/JasonSEFIDEFI/ITQEC)** is a geometry-first curriculum-development initiative connecting quantum information science, IT, software engineering and reproducible research. The curriculum covers state-space geometry, operators, symmetry, invariants, noise models and quantum recovery.
+**[QIT: Quantum Information Technology](https://github.com/JasonSEFIDEFI/QIT)** is a geometry-first curriculum-development initiative connecting quantum information science, IT, software engineering and reproducible research. The curriculum covers state-space geometry, operators, symmetry, invariants, noise models and quantum recovery.
 
-[Educational philosophy](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/docs/EDUCATIONAL_PHILOSOPHY.md) · [Proposed graduate curriculum](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/curriculum/PROGRAM.md) · [Faculty collaboration proposal](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/docs/FACULTY_PROPOSAL.md) · [Try the first lab](https://github.com/JasonSEFIDEFI/ITQEC/tree/main/labs/001-code-subspaces)
+[Educational philosophy](https://github.com/JasonSEFIDEFI/QIT/blob/main/docs/EDUCATIONAL_PHILOSOPHY.md) · [Proposed graduate curriculum](https://github.com/JasonSEFIDEFI/QIT/blob/main/curriculum/PROGRAM.md) · [Faculty collaboration proposal](https://github.com/JasonSEFIDEFI/QIT/blob/main/docs/FACULTY_PROPOSAL.md) · [Try the first lab](https://github.com/JasonSEFIDEFI/QIT/tree/main/labs/001-code-subspaces)
 
 The project is an independent educational proposal; university approval and formal program adoption have not been obtained.
 

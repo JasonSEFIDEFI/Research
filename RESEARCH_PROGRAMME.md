@@ -4,13 +4,13 @@ Jason Duran Dutton | Independent research | 16 December 2026
 
 ## The original hypothesis
 
-**Could the apparent multiplicity of the physical universe emerge from the geometry and dynamics of a single underlying entity?**
+**What makes a field mode distinguishable — and what allows it to retain its identity as it evolves?**
 
-The initial GWFM hypothesis proposes one continuous geometric worldline underlying electron and positron appearances. SEFI proposes geometric identity and stability, and DEFI investigates dynamical coupling between identity and geometry. The broader aim is to explore whether geometry, distinguishable structures and interactions can arise from a minimally constrained foundation.
+The original SEFI hypothesis investigates the electron as a mode of a field, and asks whether the electron–positron relationship can be understood through a common geometric structure. The early GWFM manuscript explores worldline geometry and opposite temporal orientations; subsequent classical field models study conjugate phase orientations, which are mathematically distinct from reversal of a regular timelike trajectory. SEFI develops candidate geometric descriptions of identity and stability, while DEFI investigates dynamical coupling between geometry and identity.
 
-This is an open research hypothesis. The current worldline models assume spacetime; its emergence and recovery of quantum field theory remain unresolved.
+The broader research goal is to determine which persistent, distinguishable structures and interactions can arise from specified mathematical foundations, establishing invariants, compatibility conditions and obstructions before attempting physical identification. The current worldline models assume spacetime; the emergence of spacetime and a derivation of physical fermions and quantum field theory remain unresolved. The classical conjugate-field representation alone does not establish those identifications.
 
-[**Original hypothesis and foundational manuscript reading order →**](README.md#the-original-sefi-hypothesis) · [**Direct manuscript links →**](README.md#foundational-manuscripts--recommended-reading-order)
+[**Original GWFM manuscript (LaTeX source) →**](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/archive/v-drive/Journal%20Submissions/GWFM/GWFM_Full_Manuscript_Dutton.tex) · [**SEFI formal construction →**](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/sefi/sefi.tex) · [**DEFI variational construction →**](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/DEFI/DEFI_Formal_Construction.tex)
 
 ## Original research vision
 

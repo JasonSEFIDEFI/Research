@@ -58,7 +58,7 @@ https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6
 
 **[Start with SEFI: The Big Picture — original geometric framework (PDF)](1.pdf)**
 
-The original GWFM, SEFI (Single Entity Field Interpretation), and DEFI proposals ask whether distinct physical entities, geometry, and interactions can emerge from the dynamics of a single underlying entity. This is an **open hypothesis**, not a demonstrated unified theory. The original worldline model assumes a spacetime background, and some early derivations require correction. The current quantum recovery results use standard quantum mechanics and do not require or validate the original hypothesis.
+The central SEFI (Single Entity Field Interpretation) hypothesis is that the electron is a mode of a field. The associated GWFM, SEFI and DEFI research asks whether distinct physical structures, geometry and interactions can emerge from the geometry and dynamics of that field. This is an **open hypothesis**, not a demonstrated unified theory. The original worldline model assumes a spacetime background, and some early derivations require correction. The current quantum recovery results use standard quantum mechanics and do not require or validate the original hypothesis.
 
 | Research direction | Where to begin |
 |---|---|

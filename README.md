@@ -6,6 +6,16 @@ How do geometry, dynamics, and constraints determine which structures can persis
 
 [Research programme](RESEARCH_PROGRAMME.md) · [Evidence and limitations](EVIDENCE_REGISTER.md) · [Publication register](PUBLICATION_REGISTER.md) · [Repository map](REPOSITORY_MAP.md)
 
+## Current research — Geometry, Information, and the Limits of Quantum Noise Characterization
+
+**What makes an interaction a source of quantum noise?** A disturbance that changes two phases together can leave their relative phase intact; a disturbance that changes their relationship can destroy encoded coherence. Understanding that distinction motivates the current investigation of field dynamics, observable noise and information protection.
+
+The central objective is to develop a mathematical framework that determines what quantum noise information is necessary for recovery, how to obtain that information economically, and how to use it to achieve a specified computational reliability at minimum cost.
+
+The current manuscript brings together mathematical analysis, computational investigation and a proposed experimental pathway. It asks which aspects of an environment must be characterized to choose a protection strategy, rather than assuming that every microscopic detail must be reconstructed. The manuscript is prepared for private academic review; independent proof review, originality assessment and laboratory validation remain open.
+
+[Public geometric quantum noise research (QN001–QN100)](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/research/geometric-quantum-noise) · [Earlier exact recovery study](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md)
+
 ## Education initiative — QIT
 
 **[QIT: Quantum Information Technology](https://github.com/JasonSEFIDEFI/QIT)** is a geometry-first curriculum-development initiative connecting quantum information science, IT, software engineering and reproducible research. The curriculum covers state-space geometry, operators, symmetry, invariants, noise models and quantum recovery.
@@ -14,7 +24,7 @@ How do geometry, dynamics, and constraints determine which structures can persis
 
 The project is an independent educational proposal; university approval and formal program adoption have not been obtained.
 
-## Featured research — Geometry-dependent quantum recovery
+## Earlier research milestone — Geometry-dependent quantum recovery
 
 **Certified separation between mixed-unitary and general quantum operations**  
 Submitted to *AVS Quantum Science*, December 20, 2026 — manuscript AQS26-AR-00298. Submission is not acceptance or peer review.
@@ -79,4 +89,4 @@ I am an independent researcher pursuing a BSIT at American InterContinental Univ
 
 No peer-reviewed journal publication or acceptance is verified by the [publication register](PUBLICATION_REGISTER.md). The programme does not claim an awarded doctorate, university sponsorship, or experimental validation of the quantum recovery results.
 
-_Last navigation review: December 20, 2026. [Rights and figure credits](RIGHTS_AND_LICENSING.md). Earlier materials remain accessible through their repositories and Git history._
+_Last navigation review: December 27, 2026. [Rights and figure credits](RIGHTS_AND_LICENSING.md). Earlier materials remain accessible through their repositories and Git history._

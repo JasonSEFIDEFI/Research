@@ -16,14 +16,6 @@ The current manuscript brings together mathematical analysis, computational inve
 
 [Public geometric quantum noise research (QN001–QN100)](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/research/geometric-quantum-noise) · [Earlier exact recovery study](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md)
 
-## Education initiative — QIT
-
-**[QIT: Quantum Information Technology](https://github.com/JasonSEFIDEFI/QIT)** is a geometry-first curriculum-development initiative connecting quantum information science, IT, software engineering and reproducible research. The curriculum covers state-space geometry, operators, symmetry, invariants, noise models and quantum recovery.
-
-[Educational philosophy](https://github.com/JasonSEFIDEFI/QIT/blob/main/docs/EDUCATIONAL_PHILOSOPHY.md) · [Proposed graduate curriculum](https://github.com/JasonSEFIDEFI/QIT/blob/main/curriculum/PROGRAM.md) · [Faculty collaboration proposal](https://github.com/JasonSEFIDEFI/QIT/blob/main/docs/FACULTY_PROPOSAL.md) · [Try the first lab](https://github.com/JasonSEFIDEFI/QIT/tree/main/labs/001-code-subspaces)
-
-The project is an independent educational proposal; university approval and formal program adoption have not been obtained.
-
 ## Earlier research milestone — Geometry-dependent quantum recovery
 
 **Certified separation between mixed-unitary and general quantum operations**  
@@ -79,6 +71,54 @@ The mathematical programme tests explicit models for invariant quantities, compa
 | Field models and engineering prototypes | [Research directions](Research-Directions.md) · [SEFI Voxel](https://github.com/JasonSEFIDEFI/SEFI-Voxel) |
 | Original manuscripts and research history | [Foundational manuscript archive](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts) · [Illustrated author book](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content) · [Previous detailed landing page](https://github.com/JasonSEFIDEFI/Research/blob/505db16c11e3eb6907e5e376066b787b6ce6d98d/README.md) |
 
+## Research development roadmap
+
+The long-term objective is to connect mathematical foundations, reproducible computation, experimental science and practical technology. The following roadmap describes proposed research directions, not institutional commitments.
+
+```mermaid
+flowchart TD
+    A["Current research<br/>Mathematics and reproducible computation"] --> B["Independent academic review"]
+    B --> C["Interdisciplinary collaboration"]
+    C --> D["Foundational physics"]
+    C --> E["Applied quantum information"]
+    D --> F["Distinctive, testable physical predictions"]
+    E --> G["Computational and engineering benchmarks"]
+    F --> H["Controlled physical experiments"]
+    G --> I["Controlled implementation tests"]
+    H --> J["Independent assessment and replication"]
+    I --> J
+    J --> K["Refine, reject or extend models<br/>Publish findings"]
+    C --> L["QIT education"]
+    K --> L
+    classDef current fill:#164e63,color:#fff,stroke:#0891b2
+    classDef pathway fill:#243b53,color:#fff,stroke:#64748b
+    classDef outcome fill:#334155,color:#fff,stroke:#94a3b8
+    class A current
+    class D,E pathway
+    class K,L outcome
+```
+
+| Proposed stage | Intended outcome |
+|---|---|
+| Academic review | Independent examination of assumptions, proofs and reproducibility |
+| Collaborative development | Faculty, researchers and students contributing complementary expertise |
+| Predictive modeling | Measurable predictions and comparisons with established models |
+| Experimental development | Feasible, calibrated tests with appropriate controls |
+| Scientific assessment | Independent replication, model refinement or rejection, and publication |
+| Educational development | Geometry-first quantum information technology education |
+
+The two research pathways are complementary but scientifically distinct. Applied quantum information results do not require acceptance of the original physical interpretation. Experimental outcomes are not presumed: evidence may support, constrain or contradict a model.
+
+Potential collaboration spans mathematical physics, quantum information, scientific software, artificial intelligence, experimental engineering and STEM education.
+
+## Education initiative — QIT
+
+**[QIT: Quantum Information Technology](https://github.com/JasonSEFIDEFI/QIT)** is a geometry-first curriculum-development initiative connecting quantum information science, IT, software engineering and reproducible research. The curriculum covers state-space geometry, operators, symmetry, invariants, noise models and quantum recovery.
+
+[Educational philosophy](https://github.com/JasonSEFIDEFI/QIT/blob/main/docs/EDUCATIONAL_PHILOSOPHY.md) · [Proposed graduate curriculum](https://github.com/JasonSEFIDEFI/QIT/blob/main/curriculum/PROGRAM.md) · [Faculty collaboration proposal](https://github.com/JasonSEFIDEFI/QIT/blob/main/docs/FACULTY_PROPOSAL.md) · [Try the first lab](https://github.com/JasonSEFIDEFI/QIT/tree/main/labs/001-code-subspaces)
+
+The project is an independent educational proposal; university approval and formal program adoption have not been obtained.
+
 ## Review, reproduce, or collaborate
 
 I am an independent researcher pursuing a BSIT at American InterContinental University. I welcome independent mathematical review, reproduction, and collaboration, particularly on physically relevant noise models and recovery implementation.
@@ -89,4 +129,4 @@ I am an independent researcher pursuing a BSIT at American InterContinental Univ
 
 No peer-reviewed journal publication or acceptance is verified by the [publication register](PUBLICATION_REGISTER.md). The programme does not claim an awarded doctorate, university sponsorship, or experimental validation of the quantum recovery results.
 
-_Last navigation review: December 27, 2026. [Rights and figure credits](RIGHTS_AND_LICENSING.md). Earlier materials remain accessible through their repositories and Git history._
+_Last navigation review: December 28, 2026. [Rights and figure credits](RIGHTS_AND_LICENSING.md). Earlier materials remain accessible through their repositories and Git history._
